@@ -358,14 +358,17 @@ function build(root, jobs){
 
   /* sitemap.xml / robots.txt。求人の lastmod は掲載開始日（毎日の再生成で日付を動かさない） */
   const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  /* 就活ガイド（guide/・記事）。記事が0本なら何も作らない。中身は guide.js の先頭 */
+  const gd = require('./guide').build(root, jobs, { esc, fmtSalary, jobPath, jobName, C, SITE });
   const urls = [{ loc: `${SITE}/`, lastmod: today, pri: '1.0' }]
+    .concat(gd.urls)
     .concat(jobs.map(j => ({ loc: SITE + jobPath(j), lastmod: String(j.createdAt || today).slice(0, 10), pri: '0.6' })));
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + urls.map(u => `<url><loc>${esc(u.loc)}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.pri}</priority></url>`).join('\n') + '\n</urlset>\n';
   fs.writeFileSync(path.join(root, 'sitemap.xml'), xml, 'utf8');
   /* 応募フォーム（apply.html?job=…）と ?job= / ?tag= 付きのトップは、どれも canonical でまとめられるだけのURLなので巡回させない（jobs・skill と同じ）。
      「/?」はクエリ付きのトップだけに当たり、トップ自体（/）は対象外 */
-  fs.writeFileSync(path.join(root, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /apply.html\nDisallow: /?\n\nSitemap: ${SITE}/sitemap.xml\n`, 'utf8');
+  fs.writeFileSync(path.join(root, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /_guide/\nDisallow: /apply.html\nDisallow: /?\n\nSitemap: ${SITE}/sitemap.xml\n`, 'utf8');
   console.log(`sitemap.xml を書き出しました: ${urls.length} URL`);
 }
 
