@@ -330,6 +330,6 @@ _guide/plan-src/<hub>.tsv（テーマ別ハブの企画）＋ tools/make-guide-p
 ```
 - 外枠は job-template.html から作る（`shell()`）。ヘッダー・フッターは job-template.html を直せばガイドにも効く。記事が0本なら guide/ を作らない。
 - 記事・ハブの下に新卒・インターン求人4件（ハブに業界 `i`／職種 `c`／区分 `k` の対応があればその求人、3件未満なら全体）を毎朝のビルドで差し込む。
-- **アイキャッチ**：`python tools/make-guide-images.py`（`--drafts` で下書きも・`--all` で全部作り直し）→ `assets/guide/<slug>.jpg`（1200×630・約50KB）。タイトル・ハブが変わった記事だけ作り直す（`assets/guide/_index.json`）。guide.js は画像があれば記事の見出し下・一覧カード・og:image・構造化データに使う。⚠ 毎朝の Actions には日本語フォントが無いので作らない＝**記事を公開するときに手元で回して画像も commit する**。色はグループ（taxonomy の順）ごと。
+- **アイキャッチ**（11/29 v5：右に写真・左に白いカード。写真は `_guide/photos/g{グループ}-{1..3}.jpg`＝Pexels 30枚、出どころは `_guide/photos/CREDITS.md`。写っている人物を当社のアドバイザー・利用者として書かない。写真が無いグループは写真なしの型）：`python tools/make-guide-images.py`（`--drafts` で下書きも・`--all` で全部作り直し）→ `assets/guide/<slug>.jpg`（1200×630・約50KB）。タイトル・ハブが変わった記事だけ作り直す（`assets/guide/_index.json`）。guide.js は画像があれば記事の見出し下・一覧カード・og:image・構造化データに使う。⚠ 毎朝の Actions には日本語フォントが無いので作らない＝**記事を公開するときに手元で回して画像も commit する**。色はグループ（taxonomy の順）ごと。
 - 公開の手順：`node tools/check-guide.js --drafts` で警告0 → drafts を articles へ移す → `python tools/make-guide-images.py` → `node rebuild.js` → 数本を目で見る → commit & push（公開はハチワレさんの合図で一括）。
 - 次に書く記事は `node tools/next-batch.js`。`robots.txt` は `/_guide/` を拒否。

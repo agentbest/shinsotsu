@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 G = os.path.join(ROOT, '_guide')
 OUT = os.path.join(ROOT, 'assets', 'guide')
-VERSION = 'v4'
+VERSION = 'v5'
+PHOTOS = os.path.join(G, 'photos')   # g{グループ番号}-{n}.jpg（Pexels。出どころは photos/CREDITS.md）。無ければ写真なしの型で作る
 W, H = 1200, 630
 ACCENT = (199, 51, 42)       # スカーレット（サイトの --accent と同じ）
 INK = (38, 32, 30)
@@ -67,7 +68,57 @@ def stairs(draw, x, y, s, col, flag):
   draw.line([fx, fy, fx, fy - 90], fill=flag, width=6)
   draw.polygon([(fx + 3, fy - 90), (fx + 62, fy - 72), (fx + 3, fy - 54)], fill=flag)
 
-def render(title, label, gi, path):
+def photo_for(gi, slug):
+  import glob
+  cands = sorted(glob.glob(os.path.join(PHOTOS, f'g{gi}-*.jpg')))
+  if not cands: return None
+  return cands[int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(cands)]
+
+def cover(img, w, h):
+  r = max(w / img.width, h / img.height)
+  img = img.resize((int(img.width * r + .5), int(img.height * r + .5)), Image.LANCZOS)
+  x = (img.width - w) // 2; y = (img.height - h) // 2
+  return img.crop((x, y, x + w, y + h))
+
+def render_photo(title, label, gi, path, ph):
+  bg, mid = GROUP_COL[gi % len(GROUP_COL)]
+  im = Image.new('RGB', (W, H), bg)
+  # 右側に写真（角丸）
+  PX, PW = 560, W - 560 - 40
+  photo = cover(Image.open(ph).convert('RGB'), PW, H - 80)
+  mask = Image.new('L', photo.size, 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, photo.width, photo.height], radius=32, fill=255)
+  im.paste(photo, (PX, 40), mask)
+  d = ImageDraw.Draw(im)
+  # 左に白いカード（写真に少し重ねる）
+  CX1 = 640
+  d.rounded_rectangle([40, 64, CX1, H - 64], radius=32, fill=(255, 255, 255))
+  d.rounded_rectangle([40, 64, 56, H - 64], radius=8, fill=mid)
+  fb = font(FONT_CAND_B, 26)
+  tw = d.textlength(label, font=fb)
+  d.rounded_rectangle([84, 100, 84 + tw + 40, 100 + 48], radius=24, fill=ACCENT)
+  d.text((104, 107), label, font=fb, fill=(255, 255, 255))
+  main, _, sub = title.partition('｜')
+  if not sub and '？' in main[:-1]:
+    i = main.index('？'); main, sub = main[:i + 1], main[i + 1:]
+  maxw = CX1 - 84 - 36
+  for size in (52, 48, 44, 40, 38):
+    fm = font(FONT_CAND_B, size)
+    lines = wrap(d, main, fm, maxw)
+    if len(lines) <= 3: break
+  y = 172
+  for ln in lines[:3]:
+    d.text((84, y), ln, font=fm, fill=INK); y += int(size * 1.36)
+  if sub:
+    fs = font(FONT_CAND_R, 26)
+    for ln in wrap(d, sub, fs, maxw)[:3]:
+      d.text((84, y + 8), ln, font=fs, fill=SUB); y += 38
+  ff = font(FONT_CAND_B, 20)
+  d.text((84, H - 108), '就活ガイド ｜ エージェントベストジョブ学生', font=ff, fill=ACCENT)
+  im.save(path, 'JPEG', quality=80, optimize=True, progressive=True)
+
+def render(title, label, gi, path, slug=''):
+  ph = photo_for(gi, slug)
+  if ph: return render_photo(title, label, gi, path, ph)
   bg, mid = GROUP_COL[gi % len(GROUP_COL)]
   im = Image.new('RGB', (W, H), bg)
   d = ImageDraw.Draw(im)
@@ -127,10 +178,11 @@ def main():
       fm = front(os.path.join(dp, f))
       if fm.get('hub') not in hub: print(f'ハブ不明: {slug}'); continue
       label, gi = hub[fm['hub']]
-      key = hashlib.sha1(f"{VERSION}|{fm.get('title','')}|{label}|{gi}".encode()).hexdigest()[:12]
+      ph = photo_for(gi, slug)
+      key = hashlib.sha1(f"{VERSION}|{fm.get('title','')}|{label}|{gi}|{os.path.basename(ph) if ph else ''}|{os.path.getsize(ph) if ph else 0}".encode()).hexdigest()[:12]
       out = os.path.join(OUT, slug + '.jpg')
       if not allf and idx.get(slug) == key and os.path.exists(out): skip += 1; continue
-      render(fm.get('title', slug), label, gi, out)
+      render(fm.get('title', slug), label, gi, out, slug)
       idx[slug] = key; made += 1
   json.dump(idx, open(idxp, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
   print(f'アイキャッチ: 作成 {made}枚・変更なし {skip}枚 → assets/guide/')
