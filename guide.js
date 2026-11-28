@@ -29,7 +29,6 @@ function shell(jobTpl){
   t = t.replace(/<!--[^>]*applybar[^>]*-->\s*/, '').replace(/<div class="applybar">__BAR__<\/div>\s*/, '');
   t = t.replace('<body class="detail-open">', '<body>');
   t = t.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="__OGTYPE__">');
-  t = t.replace('<a href="/apply.html">就活サポート</a>', '<a href="/guide/">就活ガイド</a>\n      <a href="/apply.html">就活サポート</a>');
   t = t.replace(/__APPLY__/g, '/apply.html').replace(/data-apply="__ID__"/g, 'data-apply="guide"');
   if(!/__TITLE__/.test(t) || !/__JSONLD__/.test(t) || !/__CRUMB__/.test(t)) throw new Error('job-template.html の差し込み口（__TITLE__ / __JSONLD__ / __CRUMB__）が見つかりません');
   return t;

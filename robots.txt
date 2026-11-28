@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /_guide/
 Disallow: /apply.html
 Disallow: /?
 
