@@ -251,6 +251,7 @@ const GUIDE_CSS = `<style>
   .lp__cta p{margin:0 0 12px; font-size:13.5px; color:var(--ink-2); line-height:1.8}
   .gd-ctas{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
   .gd-ctas .btn-apply,.gd-ctas .btn-detail,.gd-ctas .line-btn{width:auto; margin:0}
+  .gd-body ul.gd-check{list-style:none; padding-left:.2em}
   .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
   .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
   .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
@@ -349,7 +350,9 @@ function renderMarkdown(md, esc, bySlug){
       if(/^\s*[-*]\s+/.test(line)){
         const items = [];
         while(i < lines.length && /^\s*[-*]\s+/.test(lines[i])){ items.push(lines[i].replace(/^\s*[-*]\s+/, '')); i++; }
-        html.push(`<ul>${items.map(t => `<li>${inline(t)}</li>`).join('')}</ul>`);
+        /* チェックリスト（- [ ] …）は ☐ にして、行頭の点を消す */
+        const isCheck = items.every(t => /^\[[ xX]\]\s/.test(t));
+        html.push(`<ul${isCheck ? ' class="gd-check"' : ''}>${items.map(t => `<li>${inline(t.replace(/^\[ \]\s+/, '☐ ').replace(/^\[[xX]\]\s+/, '☑ '))}</li>`).join('')}</ul>`);
         continue;
       }
       if(/^\s*\d+[.)]\s+/.test(line)){
