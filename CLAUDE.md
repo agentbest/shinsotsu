@@ -320,3 +320,16 @@ jobsite と同じ測定ID `G-1XXMP8Y1B4`（ストリームが agent-best.net 全
 - ヒーロー直下に「就活の流れ」4ステップ図（登録・相談→求人の紹介→ES・面接対策→内定）＋「ご利用は無料」と、**職種タイル**（`#catTiles`・押すと `#q` にキーワードを流す。0件の職種は出さない＝`initCatTiles()`。件数は本文も含むキーワード一致）。
 - 一覧のうしろ（`#listView` 内）に「新卒とインターンのちがい」比較図とFAQ（`<details>`）。数字は書いていない。
 - ⚠ 既存のID（`#heroSearch` `#heroQuick` `#totalCount` 等）は変えていない。
+
+## 就活ガイド（/guide/・記事）— 2026-11-29〜
+ハチワレさん「新卒らしく悩むポイントを基礎的な就活系で2,000記事」。計画・担当表は agentbest/content-expansion（PROGRESS.md・BRIEF-shinsotsu.md）。jobs の転職ガイド（jobsite/guide.js）を移植。
+```
+_guide/articles/<slug>.md（公開）・_guide/drafts/（書きかけ・.gitignore）・_guide/plan.tsv（企画2,229本・83ハブ）・_guide/taxonomy.json・_guide/RULES.md（書き方・必読）
+_guide/plan-src/<hub>.tsv（テーマ別ハブの企画）＋ tools/make-guide-plan.py（業界・職種・学部・状況別の型 → plan.tsv と taxonomy.json を作り直す。slug は URL なので変えない）
+  → rebuild.js → static-pages.js → guide.js の build() → guide/index.html・guide/hub/<hub>/・guide/<slug>/・guide/search/ → sitemap.xml
+```
+- 外枠は job-template.html から作る（`shell()`）。ヘッダー・フッターは job-template.html を直せばガイドにも効く。記事が0本なら guide/ を作らない。
+- 記事・ハブの下に新卒・インターン求人4件（ハブに業界 `i`／職種 `c`／区分 `k` の対応があればその求人、3件未満なら全体）を毎朝のビルドで差し込む。
+- **アイキャッチ**：`python tools/make-guide-images.py`（`--drafts` で下書きも・`--all` で全部作り直し）→ `assets/guide/<slug>.jpg`（1200×630・約50KB）。タイトル・ハブが変わった記事だけ作り直す（`assets/guide/_index.json`）。guide.js は画像があれば記事の見出し下・一覧カード・og:image・構造化データに使う。⚠ 毎朝の Actions には日本語フォントが無いので作らない＝**記事を公開するときに手元で回して画像も commit する**。色はグループ（taxonomy の順）ごと。
+- 公開の手順：`node tools/check-guide.js --drafts` で警告0 → drafts を articles へ移す → `python tools/make-guide-images.py` → `node rebuild.js` → 数本を目で見る → commit & push（公開はハチワレさんの合図で一括）。
+- 次に書く記事は `node tools/next-batch.js`。`robots.txt` は `/_guide/` を拒否。

@@ -56,6 +56,9 @@ function build(root, full, h){
   const unknown = arts.filter(a => !HUB[a.hub]);
   if(unknown.length) throw new Error(`_guide/taxonomy.json にないハブの記事: ${unknown.map(a => `${a.slug}（${a.hub}）`).join('、')}`);
   const bySlug = Object.fromEntries(arts.map(a => [a.slug, a]));
+  /* アイキャッチ（tools/make-guide-images.py が assets/guide/<slug>.jpg を作る。無い記事は画像なしで出す） */
+  const EYE_DIR = path.join(root, 'assets', 'guide');
+  arts.forEach(a => { a.eye = fs.existsSync(path.join(EYE_DIR, a.slug + '.jpg')) ? `/assets/guide/${a.slug}.jpg` : null; });
   const byHub = {};
   arts.forEach(a => (byHub[a.hub] = byHub[a.hub] || []).push(a));
 
@@ -76,8 +79,9 @@ function build(root, full, h){
   const hubUrl = (hb, p = 1) => `/guide/hub/${hb}/${p > 1 ? p + '/' : ''}`;
   const crumbHtml = list => [['ホーム', '/'], ...list].map(([nm, href], i, a) => i === a.length - 1 ? `<span class="cur">${esc(nm)}</span>` : `<a href="${esc(href)}">${esc(nm)}</a><span class="sep">›</span>`).join('');
   const writePage = (rel, html) => { const d = path.join(root, rel); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html, 'utf8'); };
-  const page = ({ title, desc, canon, crumb, main, ld, robots, article }) => {
+  const page = ({ title, desc, canon, crumb, main, ld, robots, article, image }) => {
     let html = tpl;
+    if(image) html = html.replace(/https:\/\/shinsotsu\.agent-best\.net\/assets\/ogp\.jpg/g, () => SITE + image);
     if(robots) html = html.replace('<meta name="robots" content="index,follow">', () => `<meta name="robots" content="${robots}">`);
     return html
       .replace('__TITLE__', () => esc(`${title} - ${SITE_NAME}`))
@@ -89,7 +93,7 @@ function build(root, full, h){
       .replace('__CRUMB__', () => crumbHtml(crumb))
       .replace('__MAIN__', () => GUIDE_CSS + main);
   };
-  const card = a => `<a class="gd-card" href="${artUrl(a)}"><span class="gd-hub">${esc(HUB[a.hub].label)}</span><h3>${esc(a.title)}</h3><p>${esc(a.description)}</p></a>`;
+  const card = a => `<a class="gd-card" href="${artUrl(a)}">${a.eye ? `<img class="gd-thumb" src="${a.eye}" alt="" width="1200" height="630" loading="lazy" decoding="async">` : ''}<span class="gd-hub">${esc(HUB[a.hub].label)}</span><h3>${esc(a.title)}</h3><p>${esc(a.description)}</p></a>`;
   const searchBox = `<form class="gd-search" action="/guide/search/" role="search"><input type="search" name="q" placeholder="記事を検索（例：ガクチカ アルバイト、逆質問、内定承諾）" aria-label="記事を検索"><button type="submit">検索</button></form>`;
   const cta = (title = '就活の進め方や企業選びを、面談で一緒に考えませんか') => `<div class="lp__cta"><h2>${esc(title)}</h2><p>エントリーする企業の選び方や、いま募集中の新卒・インターン求人について、オンラインまたはお電話でご相談いただけます。サイトに載せていない求人も含めて、ご希望を伺ってお探しします。ご利用は無料です（手数料は採用企業負担）。</p>
       <div class="gd-ctas"><a class="btn-apply" href="/${esc(C.APPLY_PAGE)}" data-apply="guide">就活サポートに申し込む（無料）</a><a class="btn-detail" href="${esc(C.CONSULT_URL)}" target="_blank" rel="noopener">まず話だけ聞いてみる</a><a class="line-btn" href="${esc(C.LINE_ADD_URL)}" target="_blank" rel="noopener noreferrer" data-line-cta="guide">${C.LINE_ICON}<span>LINEで相談する</span></a></div></div>`;
@@ -176,7 +180,8 @@ function build(root, full, h){
       datePublished: a.pubDate, dateModified: a.updated || a.pubDate,
       author: { '@type': 'Organization', name: '株式会社エージェントベスト', url: 'https://www.agent-best.net/' },
       publisher: { '@type': 'Organization', name: '株式会社エージェントベスト', url: 'https://www.agent-best.net/' },
-      mainEntityOfPage: SITE + artUrl(a)
+      mainEntityOfPage: SITE + artUrl(a),
+      ...(a.eye ? { image: SITE + a.eye } : {})
     }, {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
@@ -189,12 +194,13 @@ function build(root, full, h){
     if(faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
       mainEntity: faq.map(([q, ans]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ans } })) });
     writePage(`guide/${a.slug}`, page({
-      title: a.title, desc: a.description, canon: artUrl(a), article: true,
+      title: a.title, desc: a.description, canon: artUrl(a), article: true, image: a.eye,
       crumb: [['就活ガイド', '/guide/'], [hub.label, hubUrl(a.hub)], [a.title, artUrl(a)]],
       main: `<article class="gd-art">
     <a class="gd-hub" href="${hubUrl(a.hub)}">${esc(hub.label)}</a>
     <h1>${esc(a.title)}</h1>
     <p class="gd-meta">公開 ${esc(a.pubDate)}${a.updated && a.updated !== a.pubDate ? `／更新 ${esc(a.updated)}` : ''}　監修：株式会社エージェントベスト（有料職業紹介 13-ユ-316964）</p>
+    ${a.eye ? `<img class="gd-eye" src="${a.eye}" alt="" width="1200" height="630" fetchpriority="high">` : ''}
     ${toc.length > 2 ? `<nav class="gd-toc" aria-label="目次"><strong>目次</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>` : ''}
     <div class="gd-body">
 ${body}
@@ -262,7 +268,9 @@ const GUIDE_CSS = `<style>
   .gd-search button{padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;cursor:pointer}
   .gd-sec{margin:28px 0}.gd-sec>h2{font-size:18px;margin:0 0 10px}.gd-sub{margin:-4px 0 10px;color:var(--ink-3);font-size:13px}
   .gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0}
-  .gd-card{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface);color:var(--ink);text-decoration:none}
+  .gd-eye{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:14px;margin:0 0 22px;border:1px solid var(--line)}
+  .gd-thumb{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-14px -16px 10px;border-radius:var(--r-card,12px) var(--r-card,12px) 0 0;object-fit:cover}
+  .gd-card{display:block;overflow:hidden;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface);color:var(--ink);text-decoration:none}
   .gd-card:hover{border-color:var(--accent)}.gd-card h3{font-size:15px;line-height:1.5;margin:4px 0 6px}.gd-card p{margin:0;font-size:13px;color:var(--ink-3);line-height:1.6}
   .gd-hub{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none}
   .gd-pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0}.gd-pager a,.gd-pager span{min-width:36px;padding:6px 10px;text-align:center;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink-2)}.gd-pager span{background:var(--accent);color:#fff;border-color:var(--accent)}
