@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>集合の問題の解き方｜ベン図と表で整理するWebテスト対策（自作例題つき） - エージェントベストジョブ学生</title>
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shinsotsu.agent-best.net/guide/test-nonverbal-set/">
+<meta name="description" content="集合の問題は、ベン図で「だけ」「両方」「どちらでもない」に区切り、重なりを1回引けば解けます。2つと3つの集合、割合、最大と最小、表で解く問題まで、自作の例題8問と練習6問を検算つきで説明します。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="エージェントベストジョブ学生">
+<meta property="og:title" content="集合の問題の解き方｜ベン図と表で整理するWebテスト対策（自作例題つき）">
+<meta property="og:description" content="集合の問題は、ベン図で「だけ」「両方」「どちらでもない」に区切り、重なりを1回引けば解けます。2つと3つの集合、割合、最大と最小、表で解く問題まで、自作の例題8問と練習6問を検算つきで説明します。">
+<meta property="og:url" content="https://shinsotsu.agent-best.net/guide/test-nonverbal-set/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://shinsotsu.agent-best.net/assets/guide/test-nonverbal-set.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shinsotsu.agent-best.net/assets/guide/test-nonverbal-set.jpg">
+<!-- 検索画面（index.html）で選んだテーマをこのページでも使う -->
+<script>try{var t=localStorage.getItem("jobsite-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1XXMP8Y1B4');
+</script>
+<!-- 見た目は検索画面と同じ。static-pages.js が template.html の <style> を assets/site.css に書き出している -->
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* この静的ページだけの調整。検索窓・マイページが無いぶん、申し込みボタンを右に寄せる */
+  .topbar__inner .btn-head{margin-left:auto}
+  .detail{padding-top:14px}
+  .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
+  .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
+  .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
+  .rel a:hover{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .rel .co{font-size:12.5px; color:var(--accent); font-weight:700}
+  .rel .m{font-size:12.5px; color:var(--ink-3); margin-top:2px}
+  .rel .m b{font-family:var(--mono); color:var(--ink); font-weight:800}
+  .pd-more{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .pd-more a{font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .dt-open{display:block; margin-top:12px; padding-top:12px; border-top:1px solid var(--line-2); font-size:12.5px; color:var(--ink-3)}
+  .dt-open a{color:var(--accent)}
+</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"集合の問題の解き方｜ベン図と表で整理するWebテスト対策（自作例題つき）","description":"集合の問題は、ベン図で「だけ」「両方」「どちらでもない」に区切り、重なりを1回引けば解けます。2つと3つの集合、割合、最大と最小、表で解く問題まで、自作の例題8問と練習6問を検算つきで説明します。","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"publisher":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"mainEntityOfPage":"https://shinsotsu.agent-best.net/guide/test-nonverbal-set/","image":"https://shinsotsu.agent-best.net/assets/guide/test-nonverbal-set.jpg"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://shinsotsu.agent-best.net/"},{"@type":"ListItem","position":2,"name":"就活ガイド","item":"https://shinsotsu.agent-best.net/guide/"},{"@type":"ListItem","position":3,"name":"Webテスト・適性検査","item":"https://shinsotsu.agent-best.net/guide/hub/test/"},{"@type":"ListItem","position":4,"name":"集合の問題の解き方｜ベン図と表で整理するWebテスト対策（自作例題つき）"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ベン図をかかずに、式だけで解いてもいいですか？","acceptedAnswer":{"@type":"Answer","text":"解ければかまいません。2つの集合で重なりを引くだけの問題なら、式のほうが早いこともあります。「だけ」「ちょうど2つ」「〜でない」が出てきたら、区画を取り違えやすいので、図か表に切りかえてください。"}},{"@type":"Question","name":"「AまたはB」には、両方に当てはまる人も入りますか？","acceptedAnswer":{"@type":"Answer","text":"集合の問題では、両方に当てはまる人も含めて考えます。両方の人を除くときは、「どちらか一方だけ」のような書き方になります。問題文に説明がついていれば、その説明に従いましょう。"}},{"@type":"Question","name":"3つの円の図がうまくかけません。","acceptedAnswer":{"@type":"Answer","text":"表で代用できます。例題7のように、「3つとも」「2つだけ」「1つだけ」の区画を縦に並べ、上から順に人数を書く方法です。円の形にこだわらず、8つの区画がそろっていれば、同じように計算できます。"}}]}]</script>
+<!-- 運営会社＝転職エージェント（有料職業紹介 13-ユ-316964）であることを検索エンジンに示す。コーポレートと同じ @id -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","EmploymentAgency"],"@id":"https://www.agent-best.net/#organization","name":"株式会社エージェントベスト","alternateName":"AGENT BEST","url":"https://www.agent-best.net/","logo":"https://www.agent-best.net/logo.png","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"港区","streetAddress":"六本木4-8-7 嶋田ビル5階"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"有料職業紹介事業許可","credentialCategory":"厚生労働大臣許可","identifier":"13-ユ-316964","recognizedBy":{"@type":"GovernmentOrganization","name":"厚生労働省"}}}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="/" aria-label="エージェントベストジョブ学生 トップ">
+      <img class="brand__mark" src="/assets/mark.png" alt="" aria-hidden="true" width="156" height="120">
+      <span class="brand__txt">
+        <span class="brand__name">エージェントベストジョブ学生</span>
+        <span class="brand__sub">AGENT BEST JOB</span>
+      </span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="/">求人を探す</a>
+      <a href="/guide/">就活ガイド</a>
+      <a href="/apply.html">就活サポート</a>
+    </nav>
+    <a class="btn-head" href="/apply.html" data-apply="guide">
+      <span class="btn-head__long">就活サポートに申し込む</span>
+      <span class="btn-head__short">無料で申し込む</span>
+      <span class="free">無料</span>
+    </a>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくず"><a href="/">ホーム</a><span class="sep">›</span><a href="/guide/">就活ガイド</a><span class="sep">›</span><a href="/guide/hub/test/">Webテスト・適性検査</a><span class="sep">›</span><span class="cur">集合の問題の解き方｜ベン図と表で整理するWebテスト対策（自作例題つき）</span></nav>
+
+  <main class="lp"><style>
+  .lp{display:block; padding:10px 0 60px; max-width:900px}
+  .lp h1{margin:8px 0 6px; font-size:clamp(1.3rem,2.6vw,1.7rem); font-weight:800; line-height:1.4}
+  .lp__lead{margin:0 0 14px; color:var(--ink-2); font-size:14.5px}
+  .lp__stats{display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 14px; padding:0; list-style:none; font-size:13px; color:var(--ink-3)}
+  .lp__stats b{font-family:var(--mono); color:var(--ink); font-weight:800; font-size:15px; margin:0 3px}
+  .lp__nav{margin:0 0 18px}
+  .lp__nav p{margin:0 0 6px; font-size:11.5px; letter-spacing:.12em; font-weight:700; color:var(--ink-3)}
+  .lp__pills{display:flex; flex-wrap:wrap; gap:6px}
+  .lp__pills a{font-size:12.5px; padding:5px 11px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink-2); text-decoration:none}
+  .lp__pills a:hover,.lp__pills a[aria-current]{border-color:var(--accent); color:var(--accent)}
+  .lp__pills a b{font-family:var(--mono); color:var(--ink-3); font-weight:600; margin-left:4px}
+  .lp__all{display:flex; justify-content:center; margin:18px 0 4px}
+  .lp__all a{display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:999px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none}
+  .lp__cta{margin-top:26px; padding:20px 22px; border:1px solid var(--line); border-radius:var(--r-card); background:var(--surface-2)}
+  .lp__cta h2{margin:0 0 6px; font-size:16px; font-weight:800}
+  .lp__cta p{margin:0 0 12px; font-size:13.5px; color:var(--ink-2); line-height:1.8}
+  .gd-ctas{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+  .gd-ctas .btn-apply,.gd-ctas .btn-detail,.gd-ctas .line-btn{width:auto; margin:0}
+  .gd-body ul.gd-check{list-style:none; padding-left:.2em}
+  .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
+  .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
+  .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
+  .rel a:hover{color:var(--accent); text-decoration:underline}
+  .rel .co{font-size:12.5px; color:var(--accent); font-weight:700}
+  .rel .m{font-size:12.5px; color:var(--ink-3); margin-top:2px}
+  .rel .m b{font-family:var(--mono); color:var(--ink); font-weight:800}
+  .gd-search{display:flex;gap:8px;margin:0 0 22px}.gd-search input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--surface)}
+  .gd-search button{padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;cursor:pointer}
+  .gd-sec{margin:28px 0}.gd-sec>h2{font-size:18px;margin:0 0 10px}.gd-sub{margin:-4px 0 10px;color:var(--ink-3);font-size:13px}
+  .gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0}
+  .gd-eye{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:14px;margin:0 0 22px;border:1px solid var(--line)}
+  .gd-thumb{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-14px -16px 10px;border-radius:var(--r-card,12px) var(--r-card,12px) 0 0;object-fit:cover}
+  .gd-card{display:block;overflow:hidden;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface);color:var(--ink);text-decoration:none}
+  .gd-card:hover{border-color:var(--accent)}.gd-card h3{font-size:15px;line-height:1.5;margin:4px 0 6px}.gd-card p{margin:0;font-size:13px;color:var(--ink-3);line-height:1.6}
+  .gd-hub{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none}
+  .gd-pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0}.gd-pager a,.gd-pager span{min-width:36px;padding:6px 10px;text-align:center;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink-2)}.gd-pager span{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .gd-art{max-width:760px}.gd-art h1{font-size:clamp(21px,3.4vw,28px);line-height:1.45;margin:6px 0 8px}
+  .gd-meta{font-size:12.5px;color:var(--ink-3);margin:0 0 18px}
+  .gd-toc{margin:0 0 24px;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}.gd-toc ol{margin:6px 0 0;padding-left:1.4em;font-size:14px;line-height:1.9}
+  .gd-body{font-size:16px;line-height:1.95;color:var(--ink)}.gd-body h2{font-size:21px;line-height:1.5;margin:40px 0 14px;padding:0 0 8px;border-bottom:2px solid var(--line)}
+  .gd-body h3{font-size:17.5px;margin:28px 0 10px}.gd-body h4{font-size:16px;margin:22px 0 8px}.gd-body p{margin:0 0 16px}
+  .gd-body ul,.gd-body ol{margin:0 0 18px;padding-left:1.4em}.gd-body li{margin:0 0 6px}
+  .gd-body .gd-tw{overflow-x:auto;margin:0 0 18px}.gd-body table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.7}
+  .gd-body th,.gd-body td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.gd-body th{background:var(--surface-2)}
+  .gd-body blockquote{margin:0 0 18px;padding:10px 16px;border-left:4px solid var(--line);color:var(--ink-2)}
+  .gd-box{margin:22px 0;padding:16px 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}.gd-box p:last-child,.gd-box ul:last-child{margin-bottom:0}
+  .gd-box__label{font-weight:800;font-size:14px;margin:0 0 6px}.gd-box--view{border-color:var(--accent);background:var(--surface)}.gd-box--view .gd-box__label{color:var(--accent)}
+  .gd-box--caution{border-color:#e0a100;background:#fffaf0}.gd-box--caution .gd-box__label{color:#9a6700}
+  .gd-sources{margin:30px 0 0;font-size:13.5px}.gd-sources h2{font-size:15px;margin:0 0 6px}.gd-sources p{color:var(--ink-3);font-size:12.5px}
+  .gd-data{margin:34px 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface-2)}.gd-data h2{font-size:18px;margin:0 0 6px}
+  .gd-data__note{font-size:12.5px;color:var(--ink-3);margin:0 0 12px}.gd-data__more{font-size:14px;margin:10px 0}
+</style><article class="gd-art">
+    <a class="gd-hub" href="/guide/hub/test/">Webテスト・適性検査</a>
+    <h1>集合の問題の解き方｜ベン図と表で整理するWebテスト対策（自作例題つき）</h1>
+    <p class="gd-meta">公開 2026-12-12　監修：株式会社エージェントベスト（有料職業紹介 13-ユ-316964）</p>
+    <img class="gd-eye" src="/assets/guide/test-nonverbal-set.jpg" alt="" width="1200" height="630" fetchpriority="high">
+    <nav class="gd-toc" aria-label="目次"><strong>目次</strong><ol><li><a href="#s1">まず4つの区画に分ける</a></li><li><a href="#s2">2つの集合の例題</a></li><li><a href="#s3">図より表が早い問題もある</a></li><li><a href="#s4">3つの集合は「真ん中」から埋める</a></li><li><a href="#s5">どの解き方を選ぶ？</a></li><li><a href="#s6">練習問題6問</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+    <div class="gd-body">
+<p>集合の問題は、<strong>ベン図をかいて全体をいくつかの区画に分け、分かる区画から数字を入れる</strong>と解けます。2つの集合なら、区画は「Aだけ」「両方」「Bだけ」「どちらでもない」の4つです。AとBをそのまま足すと「両方」を2回数えるので、1回ぶん引く。この考え方が、どの問題でも土台になります。</p>
+<p>この記事では、2つの集合から3つの集合まで、自作の例題8問で順に説明します。例題は実際の検査の問題とは関係がなく、答えはすべて別に計算して確かめました。非言語分野の全体像は<a href="/guide/test-nonverbal-basics/">非言語分野とは？</a>にあります。出題の有無や形式は検査によって違うため、受ける検査の案内を確認してください。</p>
+<h2 id="s1">まず4つの区画に分ける</h2>
+<p>長方形の中に、重なる2つの円をかきます。長方形が全体、円が集合Aと集合Bです。</p>
+<div class="gd-tw"><table><thead><tr><th>区画</th><th>意味</th><th>図の場所</th></tr></thead><tbody><tr><td>ア</td><td>Aだけ</td><td>Aの円のうち、重なりの外</td></tr><tr><td>イ</td><td>AもBも（両方）</td><td>2つの円の重なり</td></tr><tr><td>ウ</td><td>Bだけ</td><td>Bの円のうち、重なりの外</td></tr><tr><td>エ</td><td>どちらでもない</td><td>2つの円の外</td></tr></tbody></table></div>
+<p>すると、問題文に出てくる人数は、次の足し算で表せます。</p>
+<ul><li>Aの人数＝ア＋イ</li><li>Bの人数＝イ＋ウ</li><li>少なくとも一方＝ア＋イ＋ウ＝A＋B－両方</li><li>全体＝ア＋イ＋ウ＋エ</li></ul>
+<p>式を丸ごと覚えるより、<strong>「いま分かっている数字は、どの区画の合計か」</strong>を図で確かめるほうが、取り違えを防げます。</p>
+<h3>問題文の言葉を区画に直す</h3>
+<div class="gd-tw"><table><thead><tr><th>問題文の言葉</th><th>当てはまる区画</th></tr></thead><tbody><tr><td>Aを選んだ人</td><td>ア＋イ（Bも選んだ人を含む）</td></tr><tr><td>Aだけを選んだ人</td><td>ア</td></tr><tr><td>AもBも選んだ人</td><td>イ</td></tr><tr><td>AまたはBを選んだ人、少なくとも一方</td><td>ア＋イ＋ウ</td></tr><tr><td>どちらか一方だけを選んだ人</td><td>ア＋ウ</td></tr><tr><td>どちらも選ばなかった人</td><td>エ</td></tr><tr><td>Aを選ばなかった人</td><td>ウ＋エ</td></tr></tbody></table></div>
+<p>「Aを選んだ人」と「Aだけを選んだ人」は別の人数です。<strong>「だけ」「のみ」「も」に印をつけてから</strong>図に移りましょう。</p>
+<h2 id="s2">2つの集合の例題</h2>
+<p>先に自分で図をかいてから、考え方を読んでください。</p>
+<h3>例題1：どちらでもない人を求める</h3>
+<blockquote><p>120人に、通学で使う乗り物を聞いた。電車を使う人は75人、バスを使う人は58人、両方を使う人は32人だった。どちらも使わない人は何人か。</p></blockquote>
+<p><strong>考え方</strong>：先に「少なくとも一方」を出し、全体から引きます。</p>
+<ul><li>少なくとも一方：75＋58－32＝101人</li><li>どちらも使わない：120－101＝19人</li></ul>
+<p><strong>答え：19人</strong></p>
+<p>検算：電車だけ43人、両方32人、バスだけ26人、どちらもなし19人。合わせて120人です。120－75－58と引くとマイナスになります。<strong>重なりを2回引いている</strong>しるしです。</p>
+<h3>例題2：「だけ」の人数を求める</h3>
+<blockquote><p>150人の学生のうち、一人暮らしの人は63人、自転車を持っている人は84人、どちらにも当てはまらない人は27人だった。一人暮らしで、自転車を持っていない人は何人か。</p></blockquote>
+<p><strong>考え方</strong>：求めるのは「一人暮らしだけ」の区画です。重なりが書かれていないので、先に出します。</p>
+<ul><li>少なくとも一方：150－27＝123人</li><li>両方：63＋84－123＝24人</li><li>一人暮らしだけ：63－24＝39人</li></ul>
+<p><strong>答え：39人</strong></p>
+<p>24人で答えを書き終えると誤りです。重なりは途中の数字なので、問いの最後の一文に戻って確かめます。</p>
+<h3>例題3：割合がまざる</h3>
+<blockquote><p>240人のうち、35％が英語の講座を、45％が情報の講座を受けた。英語の講座を受けた人の4分の1は、情報の講座も受けていた。どちらも受けていない人は何人か。</p></blockquote>
+<p><strong>考え方</strong>：「4分の1」のもとになるのは全体ではなく、<strong>英語を受けた人</strong>です。</p>
+<ul><li>英語：240×0.35＝84人、情報：240×0.45＝108人</li><li>両方：84÷4＝21人</li><li>少なくとも一方：84＋108－21＝171人</li><li>どちらも受けていない：240－171＝69人</li></ul>
+<p><strong>答え：69人</strong></p>
+<p>もとにする量の見つけ方は<a href="/guide/test-nonverbal-percent/">割合・百分率の問題の考え方</a>で説明しています。</p>
+<h3>例題4：全体の人数が書かれていない</h3>
+<blockquote><p>あるアンケートで、Pに賛成した人は62％、Qに賛成した人は48％、どちらにも賛成しなかった人は15％だった。PとQの両方に賛成した人は45人である。アンケートに答えた人は何人か。</p></blockquote>
+<p><strong>考え方</strong>：全体を100％として、重なりの割合を出してから人数に直します。</p>
+<ul><li>少なくとも一方：100－15＝85％</li><li>両方：62＋48－85＝25％</li><li>全体の25％が45人なので、45÷0.25＝180人</li></ul>
+<p><strong>答え：180人</strong></p>
+<h3>例題5：重なりの最大と最小</h3>
+<blockquote><p>100人に、旅行先として行きたい場所を聞いた。海を選んだ人は68人、山を選んだ人は57人だった。両方を選んだ人は、最も多くて何人、最も少なくて何人か。</p></blockquote>
+<p><strong>考え方</strong>：2つの円を、できるだけ重ねた場合と、できるだけ離した場合を考えます。</p>
+<ul><li>最も多い：人数の少ない山の円が、海の円にすっぽり入るとき。57人</li><li>最も少ない：どちらも選ばない人が0人のとき。68＋57－100＝25人</li></ul>
+<p><strong>答え：最も多くて57人、最も少なくて25人</strong></p>
+<p>足した人数が全体を超えなければ、最小は0人です。たとえば全体が130人なら、68＋57＝125人なので、まったく重ならない場合も考えられます。</p>
+<h2 id="s3">図より表が早い問題もある</h2>
+<p>「1年生か2年生か」「参加したか、しなかったか」のように、<strong>全員がどちらかに入る分け方が2組</strong>あるときは、縦横の表が向いています。</p>
+<h3>例題6：表で空欄を埋める</h3>
+<blockquote><p>1年生と2年生が合わせて160人いる。1年生は90人である。合宿に参加した人は全部で104人で、2年生のうち25人は参加しなかった。参加した1年生は何人か。</p></blockquote>
+<p><strong>考え方</strong>：分かっている数字を表に入れ、合計との差で空欄を埋めます。太字が計算した数字です。</p>
+<div class="gd-tw"><table><thead><tr><th>学年</th><th>参加</th><th>不参加</th><th>合計</th></tr></thead><tbody><tr><td>1年生</td><td><strong>59</strong></td><td><strong>31</strong></td><td>90</td></tr><tr><td>2年生</td><td><strong>45</strong></td><td>25</td><td><strong>70</strong></td></tr><tr><td>合計</td><td>104</td><td><strong>56</strong></td><td>160</td></tr></tbody></table></div>
+<ul><li>2年生の合計：160－90＝70人</li><li>2年生の参加：70－25＝45人</li><li>1年生の参加：104－45＝59人</li></ul>
+<p><strong>答え：59人</strong></p>
+<p>検算：1年生の不参加は90－59＝31人。不参加の合計は31＋25＝56人で、160－104＝56人と合います。表は<strong>縦と横の両方から検算できる</strong>のがよい点です。</p>
+<aside class="gd-box gd-box--view"><p class="gd-box__label">エージェントベストの見解</p><p>Webテストを行うかどうか、どの形式かは、会社によって違います。受ける会社の案内に検査の名前や受け方が書かれていないときは、ご質問いただければ企業に確認できます。形式が分かるまでの間は、集合や割合のように、ほかの問題にも使える整理のしかたから手をつけることをおすすめします。</p></aside>
+<h2 id="s4">3つの集合は「真ん中」から埋める</h2>
+<p>3つの円をかくと、区画は円の中に7つ、外に1つの、合わせて8つになります。順番を決めておくと迷いません。</p>
+<ol><li>3つとも当てはまる真ん中</li><li>2つだけに当てはまる3か所</li><li>1つだけに当てはまる3か所</li><li>どれにも当てはまらない外側</li></ol>
+<h3>例題7：3つの集合</h3>
+<blockquote><p>100人に、朝食でよく食べる物を聞いた。パンは52人、ご飯は45人、果物は38人だった。パンとご飯の両方は20人、ご飯と果物の両方は15人、パンと果物の両方は18人で、3つとも選んだ人は8人いた。(1) どれも選ばなかった人は何人か。(2) ちょうど2つを選んだ人は何人か。</p></blockquote>
+<p><strong>考え方</strong>：「パンとご飯の両方20人」には、<strong>3つとも選んだ8人が含まれています</strong>。真ん中の8を入れてから、引いていきます。</p>
+<div class="gd-tw"><table><thead><tr><th>区画</th><th>計算</th><th>人数</th></tr></thead><tbody><tr><td>3つとも</td><td>問題文のとおり</td><td>8</td></tr><tr><td>パンとご飯だけ</td><td>20－8</td><td>12</td></tr><tr><td>ご飯と果物だけ</td><td>15－8</td><td>7</td></tr><tr><td>パンと果物だけ</td><td>18－8</td><td>10</td></tr><tr><td>パンだけ</td><td>52－12－10－8</td><td>22</td></tr><tr><td>ご飯だけ</td><td>45－12－7－8</td><td>18</td></tr><tr><td>果物だけ</td><td>38－7－10－8</td><td>13</td></tr></tbody></table></div>
+<ul><li>(1) 円の中の合計は90人なので、100－90＝10人</li><li>(2) 12＋7＋10＝29人</li></ul>
+<p><strong>答え：(1) 10人、(2) 29人</strong></p>
+<p>(1)だけなら、式でも出せます。1つずつの人数を足し、2つの重なりを引き、3つの重なりを足し戻します。</p>
+<blockquote><p>52＋45＋38－20－15－18＋8＝90</p></blockquote>
+<p>最後に8を足すのは、真ん中の人を3回足して3回引き、いったん0回にしてしまうからです。20＋15＋18を(2)の答えにすると、真ん中の人を3回数えることになります。</p>
+<h3>例題8：延べ人数から求める</h3>
+<blockquote><p>80人が、3つの講座から1つ以上を選んだ。選んだ人数を講座ごとに数えて合計すると、125人だった。3つとも選んだ人は9人いた。ちょうど2つを選んだ人は何人か。</p></blockquote>
+<p><strong>考え方</strong>：2つ選んだ人は2回、3つ選んだ人は3回数えられています。ちょうど2つの人をx人とすると、1つだけの人は(80－9－x)＝(71－x)人です。</p>
+<ul><li>(71－x)＋2x＋3×9＝125</li><li>x＋98＝125</li><li>x＝27</li></ul>
+<p><strong>答え：27人</strong></p>
+<p>検算：1つだけは44人。44×1＋27×2＋9×3＝44＋54＋27＝125人で合います。式の立て方に慣れたい人は<a href="/guide/test-nonverbal-equation/">推論と方程式の問題の考え方</a>も読んでください。</p>
+<aside class="gd-box gd-box--point"><p class="gd-box__label">ポイント</p><ul><li>数字を見たら「どの区画の合計か」を図で確かめる</li><li>2つの集合は、足して重なりを1回引く</li><li>全員を2通りに分ける条件が2組なら、表に書く</li><li>3つの集合は、真ん中から外へ順に埋める</li></ul></aside>
+<h2 id="s5">どの解き方を選ぶ？</h2>
+<div class="gd-tw"><table><thead><tr><th>問題の形</th><th>向いている書き方</th></tr></thead><tbody><tr><td>2つの条件で、重なりが問われる</td><td>円2つのベン図</td></tr><tr><td>「〜でない人」の数字が出てくる</td><td>縦横の表</td></tr><tr><td>3つの条件がある</td><td>円3つのベン図</td></tr><tr><td>割合だけで、人数がない</td><td>全体を100と置いた図</td></tr><tr><td>最大・最小を聞かれる</td><td>円を重ねた図と、離した図の2枚</td></tr><tr><td>延べ人数が出てくる</td><td>区画を文字で置いて方程式</td></tr></tbody></table></div>
+<p>図はきれいな円でなくてかまいません。区画が見分けられれば十分です。書く場所の準備は<a href="/guide/test-home-paper/">Webテスト中のメモ用紙は何を用意する？</a>で扱っています。</p>
+<h3>間違えたときの見直し方</h3>
+<div class="gd-tw"><table><thead><tr><th>起きたこと</th><th>考えられる原因</th><th>次に試すこと</th></tr></thead><tbody><tr><td>区画の人数がマイナスになる</td><td>重なりを引きすぎた</td><td>「Aの人数」に重なりが入っているかを見る</td></tr><tr><td>合計が全体と合わない</td><td>どちらでもない人を忘れた</td><td>円の外にも数字を書く</td></tr><tr><td>答えが選択肢にない</td><td>途中の数字を答えた</td><td>問いの最後の一文を読み直す</td></tr></tbody></table></div>
+<h2 id="s6">練習問題6問</h2>
+<ol><li>90人のうち、犬を飼ったことがある人は47人、猫は39人、両方は16人。どちらもない人は何人か。</li><li>130人のうち、Aを選んだ人は72人、Bは66人、どちらも選ばなかった人は14人。Aだけを選んだ人は何人か。</li><li>60人のうち、Aは41人、Bは35人。両方の人数は、最も少なくて何人、最も多くて何人か。</li><li>Aを選んだ人は55％、Bは40％、両方は18％。どちらも選ばなかった人は何％か。</li><li>70人のうち、Aは30人、Bは26人、Cは24人。AとBは10人、BとCは9人、CとAは8人、3つともは4人。どれも選ばなかった人は何人か。</li><li>Aは48人、Bは36人。Aだけの人は、Bだけの人の3倍いる。両方の人は何人か。</li></ol>
+<p><strong>答えと式</strong></p>
+<div class="gd-tw"><table><thead><tr><th>問題</th><th>式</th><th>答え</th></tr></thead><tbody><tr><td>1</td><td>90－(47＋39－16)</td><td>20人</td></tr><tr><td>2</td><td>両方は72＋66－116＝22、72－22</td><td>50人</td></tr><tr><td>3</td><td>41＋35－60＝16、多いほうは35</td><td>16人、35人</td></tr><tr><td>4</td><td>100－(55＋40－18)</td><td>23％</td></tr><tr><td>5</td><td>70－(30＋26＋24－10－9－8＋4)＝70－57</td><td>13人</td></tr><tr><td>6</td><td>48－x＝3(36－x)</td><td>30人</td></tr></tbody></table></div>
+<p>6は、x＝30のとき、Aだけが18人、Bだけが6人。18は6の3倍なので合っています。</p>
+<aside class="gd-box gd-box--view"><p class="gd-box__label">エージェントベストの見解</p><p>対策の時間が少ないときは、例題1・2・7を、図をかくところから何も見ずに解き直すことをおすすめします。手が止まった場所が「言葉を区画に直す所」なのか「計算」なのかを分けると、次に練習することがはっきりします。</p></aside>
+<h2 id="s7">よくある質問</h2>
+<h3>ベン図をかかずに、式だけで解いてもいいですか？</h3>
+<p>解ければかまいません。2つの集合で重なりを引くだけの問題なら、式のほうが早いこともあります。「だけ」「ちょうど2つ」「〜でない」が出てきたら、区画を取り違えやすいので、図か表に切りかえてください。</p>
+<h3>「AまたはB」には、両方に当てはまる人も入りますか？</h3>
+<p>集合の問題では、両方に当てはまる人も含めて考えます。両方の人を除くときは、「どちらか一方だけ」のような書き方になります。問題文に説明がついていれば、その説明に従いましょう。</p>
+<h3>3つの円の図がうまくかけません。</h3>
+<p>表で代用できます。例題7のように、「3つとも」「2つだけ」「1つだけ」の区画を縦に並べ、上から順に人数を書く方法です。円の形にこだわらず、8つの区画がそろっていれば、同じように計算できます。</p>
+    </div>
+    
+  </article>
+  <section class="gd-data" aria-label="募集中の求人">
+      <h2>募集中の新卒・インターン求人</h2>
+      <p class="gd-data__note">2026-12-18時点でエージェントベストジョブ学生に掲載中の求人です（毎朝更新）。</p>
+      <ul class="lp__stats"><li>新卒<b>193</b>件</li><li>インターン<b>58</b>件</li><li><b>126</b>社が募集中</li></ul>
+      <ul class="rel"><li><span class="co">株式会社TWOSTONE&amp;Sons</span><a href="/job/rec4QN9lMsy4yE3cO/">第2新卒オープンポジション（25卒/26卒）</a><div class="m"><b>324〜420万円</b> ・ 新卒</div></li><li><span class="co">ポート株式会社</span><a href="/job/recEL6ZDh4FaIhmB3/">【CAマネージャー候補_新卒領域】数十億規模の事業を動かす意思決定ポジション／業界最大級から圧倒的市場No.1へ</a><div class="m"><b>552〜804万円</b> ・ 新卒</div></li><li><span class="co">Nehan株式会社</span><a href="/job/rec86h6colz2HMmn1/">【学生インターン】AI×行政のスタートアップで営業・カスタマーサクセスに挑戦</a><div class="m"><b>応相談</b> ・ インターン</div></li><li><span class="co">ポート株式会社</span><a href="/job/recYtW9ohDK7T1pAo/">【大阪CAマネージャー候補_新卒領域】10名規模から組織拡大中！／業界最大級基盤×1,200名企業で挑む拠点グロース／支社長直下</a><div class="m"><b>552〜804万円</b> ・ 新卒</div></li></ul>
+      <div class="lp__all"><a href="/">新卒・インターンの求人をすべて見る →</a></div>
+    </section>
+  <div class="lp__cta"><h2>就活の進め方や企業選びを、面談で一緒に考えませんか</h2><p>エントリーする企業の選び方や、いま募集中の新卒・インターン求人について、オンラインまたはお電話でご相談いただけます。サイトに載せていない求人も含めて、ご希望を伺ってお探しします。ご利用は無料です（手数料は採用企業負担）。</p>
+      <div class="gd-ctas"><a class="btn-apply" href="/apply.html" data-apply="guide">就活サポートに申し込む（無料）</a><a class="btn-detail" href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener">まず話だけ聞いてみる</a><a class="line-btn" href="https://line.me/R/ti/p/@697nxhbt?oat_content=url&amp;ts=08302134" target="_blank" rel="noopener noreferrer" data-line-cta="guide"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>LINEで相談する</span></a></div></div>
+  <section class="gd-sec"><h2>あわせて読みたい</h2><div class="gd-grid"><a class="gd-card" href="/guide/test-nonverbal-basics/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-basics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>非言語分野とは？Webテストの計算・図表問題の基本を自作の例題で解説</h3><p>非言語分野は、Webテストの中で割合・速さ・集合・場合の数・図表の読み取りなど、数学的な考え方を問う分野です。扱う内容と解き方の基本の考え方を、自作の例題8問とその検算つきで整理しました。</p></a><a class="gd-card" href="/guide/test-nonverbal-percent/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-percent.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>割合・百分率の問題の考え方｜Webテスト非言語の基本を自作例題で解説</h3><p>割合の問題は「もとにする量」を見つければ、かけ算かわり算かが決まります。増減、逆算、割合の割合、ポイントとの違い、食塩水、内訳が変わる問題まで、検算つきの自作の例題8問と練習6問で考え方を整理しました。</p></a><a class="gd-card" href="/guide/test-nonverbal-equation/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-equation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>推論と方程式の問題の考え方｜条件の整理の仕方を自作例題10問で解説</h3><p>推論は、条件を記号に直し、いちばん強い条件から図や表に置き、残った場合をすべて書き出せば解けます。方程式は、何をxと置くかと、等しいものを探すことが先です。検算つきの自作例題10問と練習6問で整理の仕方を説明します。</p></a><a class="gd-card" href="/guide/test-nonverbal-permutation/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-permutation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>順列・組み合わせの問題の考え方｜見分け方と自作例題で学ぶWebテスト非言語</h3><p>順列と組み合わせは、選んだものを入れかえると別の結果になるかで見分けます。掛け算と足し算の使い分け、少なくとも1人、隣り合う並び、最短経路、組分けまで、自作の例題8問と練習7問を検算つきで説明します。</p></a><a class="gd-card" href="/guide/test-home-paper/"><img class="gd-thumb" src="/assets/guide/test-home-paper.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>Webテスト中のメモ用紙は何を用意する？紙と筆記用具の選び方と使い方</h3><p>Webテストでメモ用紙や筆記用具が使えるかは、受検の案内で決まります。使えると書かれていれば、書き込みやすい無地や方眼の紙と、消さずに書き進められる筆記用具を用意するのが基本です。選び方と、計算を速くする書き方をまとめました。</p></a><a class="gd-card" href="/guide/test-anxiety/"><img class="gd-thumb" src="/assets/guide/test-anxiety.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>Webテスト本番で緊張しないために｜前日の夜から開始直後までの過ごし方</h3><p>Webテスト本番の緊張は、なくそうとするより、直前にすることを減らし「緊張していても進める決めごと」を用意すると扱いやすくなります。前日の夜・受ける前・開始直後・途中で焦ったときの動き方と、自宅とテストセンターの違いを紹介します。</p></a></div></section>
+  <p class="gd-data__more"><a href="/guide/hub/test/">Webテスト・適性検査の記事をもっと見る →</a>　<a href="/guide/">就活ガイドのトップへ →</a></p>
+  <nav class="lp__nav" aria-label="就活の始め方・スケジュール"><p>就活の始め方・スケジュール</p><div class="lp__pills"><a href="/guide/hub/start/">就活の始め方・全体像<b>35</b></a><a href="/guide/hub/schedule/">時期別のやること<b>44</b></a><a href="/guide/hub/worry/">就活の悩み・不安<b>81</b></a><a href="/guide/hub/balance/">学業・お金・生活との両立<b>30</b></a></div></nav><nav class="lp__nav" aria-label="自己分析・企業選び"><p>自己分析・企業選び</p><div class="lp__pills"><a href="/guide/hub/self/">自己分析<b>61</b></a><a href="/guide/hub/axis/">就活の軸・企業選び<b>44</b></a><a href="/guide/hub/industry-basics/">業界研究の進め方<b>31</b></a><a href="/guide/hub/company/">企業研究<b>51</b></a><a href="/guide/hub/jobtype-basics/">職種研究の進め方<b>26</b></a></div></nav><nav class="lp__nav" aria-label="インターン・説明会・OB訪問"><p>インターン・説明会・OB訪問</p><div class="lp__pills"><a href="/guide/hub/intern/">インターンシップ<b>82</b></a><a href="/guide/hub/event/">説明会・就活イベント<b>31</b></a><a href="/guide/hub/obog/">OB・OG訪問<b>40</b></a></div></nav><nav class="lp__nav" aria-label="ES・書類"><p>ES・書類</p><div class="lp__pills"><a href="/guide/hub/es/">エントリーシート<b>83</b></a><a href="/guide/hub/gakuchika/">ガクチカ<b>71</b></a><a href="/guide/hub/pr/">自己PR<b>72</b></a><a href="/guide/hub/motive/">志望動機<b>47</b></a><a href="/guide/hub/resume/">履歴書・証明写真・書類<b>32</b></a></div></nav><nav class="lp__nav" aria-label="Webテスト・GD・面接"><p>Webテスト・GD・面接</p><div class="lp__pills"><a href="/guide/hub/test/" aria-current="true">Webテスト・適性検査<b>63</b></a><a href="/guide/hub/gd/">グループディスカッション<b>40</b></a><a href="/guide/hub/interview/">面接の基本<b>61</b></a><a href="/guide/hub/iq/">面接の質問と答え方<b>152</b></a><a href="/guide/hub/online/">オンライン面接・録画面接<b>25</b></a></div></nav><nav class="lp__nav" aria-label="就活マナー"><p>就活マナー</p><div class="lp__pills"><a href="/guide/hub/mail/">メール・連絡のマナー<b>49</b></a><a href="/guide/hub/phone/">電話のマナー<b>20</b></a><a href="/guide/hub/dress/">服装・身だしなみ<b>30</b></a><a href="/guide/hub/manner/">訪問・会話のマナー<b>31</b></a></div></nav><nav class="lp__nav" aria-label="内定・入社まで"><p>内定・入社まで</p><div class="lp__pills"><a href="/guide/hub/naitei/">内定・承諾・辞退<b>68</b></a><a href="/guide/hub/offerdoc/">求人票・労働条件の読み方<b>53</b></a><a href="/guide/hub/nyusha/">内定後〜入社準備<b>50</b></a></div></nav><nav class="lp__nav" aria-label="業界別の就活"><p>業界別の就活</p><div class="lp__pills"><a href="/guide/hub/ind-it-web/">IT・Web業界<b>12</b></a><a href="/guide/hub/ind-sier/">SIer・ITサービス業界<b>12</b></a><a href="/guide/hub/ind-consulting/">コンサル業界<b>12</b></a><a href="/guide/hub/ind-hr/">人材業界<b>12</b></a><a href="/guide/hub/ind-advertising/">広告業界<b>12</b></a><a href="/guide/hub/ind-media/">マスコミ・出版業界<b>12</b></a><a href="/guide/hub/ind-entertainment/">エンタメ・ゲーム業界<b>12</b></a><a href="/guide/hub/ind-trading/">商社業界<b>12</b></a><a href="/guide/hub/ind-bank/">銀行業界<b>12</b></a><a href="/guide/hub/ind-securities/">証券業界<b>12</b></a><a href="/guide/hub/ind-insurance/">保険業界<b>12</b></a><a href="/guide/hub/ind-nonbank/">カード・リース業界<b>12</b></a><a href="/guide/hub/ind-realestate/">不動産業界<b>12</b></a><a href="/guide/hub/ind-construction/">建設業界<b>12</b></a><a href="/guide/hub/ind-housing/">住宅業界<b>12</b></a><a href="/guide/hub/ind-auto/">自動車業界<b>12</b></a><a href="/guide/hub/ind-electronics/">電機・電子部品業界<b>12</b></a><a href="/guide/hub/ind-machinery/">機械業界<b>12</b></a><a href="/guide/hub/ind-chemical/">化学・素材業界<b>12</b></a><a href="/guide/hub/ind-food/">食品・飲料業界<b>12</b></a><a href="/guide/hub/ind-consumer/">日用品・化粧品業界<b>12</b></a><a href="/guide/hub/ind-pharma/">医薬品・医療機器業界<b>12</b></a><a href="/guide/hub/ind-healthcare/">医療・福祉業界<b>12</b></a><a href="/guide/hub/ind-energy/">エネルギー業界<b>12</b></a><a href="/guide/hub/ind-transport/">運輸・物流業界<b>12</b></a><a href="/guide/hub/ind-telecom/">通信業界<b>12</b></a><a href="/guide/hub/ind-retail/">小売業界<b>12</b></a><a href="/guide/hub/ind-apparel/">アパレル業界<b>12</b></a><a href="/guide/hub/ind-food-service/">外食業界<b>12</b></a><a href="/guide/hub/ind-hotel-travel/">ホテル・旅行業界<b>12</b></a><a href="/guide/hub/ind-education/">教育業界<b>12</b></a></div></nav><nav class="lp__nav" aria-label="職種別の就活"><p>職種別の就活</p><div class="lp__pills"><a href="/guide/hub/job-sales/">営業職<b>10</b></a><a href="/guide/hub/job-engineer/">ITエンジニア<b>10</b></a><a href="/guide/hub/job-data/">データサイエンティスト<b>10</b></a><a href="/guide/hub/job-marketing/">マーケティング職<b>10</b></a><a href="/guide/hub/job-planning/">企画職・事業開発<b>10</b></a><a href="/guide/hub/job-hr/">人事職<b>10</b></a><a href="/guide/hub/job-accounting/">経理・財務職<b>10</b></a><a href="/guide/hub/job-general/">総合職<b>10</b></a><a href="/guide/hub/job-consultant/">コンサルタント職<b>10</b></a><a href="/guide/hub/job-cs/">カスタマーサクセス<b>10</b></a><a href="/guide/hub/job-career-advisor/">キャリアアドバイザー<b>10</b></a><a href="/guide/hub/job-designer/">デザイナー職<b>10</b></a><a href="/guide/hub/job-editor/">編集・ライター職<b>10</b></a><a href="/guide/hub/job-rnd/">研究・開発職<b>10</b></a><a href="/guide/hub/job-mfg-engineer/">設計・生産技術職<b>10</b></a><a href="/guide/hub/job-sekou/">施工管理職<b>10</b></a><a href="/guide/hub/job-clerk/">一般職・事務職<b>10</b></a><a href="/guide/hub/job-pdm/">プロダクトマネージャー<b>10</b></a><a href="/guide/hub/job-legal/">法務職<b>10</b></a><a href="/guide/hub/job-creator/">映像・クリエイター職<b>10</b></a></div></nav><nav class="lp__nav" aria-label="学部・状況別の就活"><p>学部・状況別の就活</p><div class="lp__pills"><a href="/guide/hub/faculty/">学部・専攻別<b>90</b></a><a href="/guide/hub/grad-school/">大学院生の就活<b>25</b></a><a href="/guide/hub/situation/">状況別の就活<b>39</b></a></div></nav></main>
+</div>
+
+<footer class="site-foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <img class="foot__logo foot__logo--light" src="/assets/logo.png" alt="株式会社エージェントベスト" width="508" height="120">
+      <img class="foot__logo foot__logo--dark" src="/assets/logo-white.png" alt="" aria-hidden="true" width="508" height="120">
+      <strong>エージェントベストジョブ学生</strong>
+      <span>人材紹介サービス「エージェントベスト」が運営しています。ご利用はすべて無料です（紹介手数料は採用企業からいただきます）。</span>
+    </div>
+    <dl class="foot__meta">
+      <dt>運営会社</dt><dd>株式会社エージェントベスト</dd>
+      <dt>所在地</dt><dd>東京都港区六本木4-8-7 嶋田ビル5階</dd>
+      <dt>許可番号</dt><dd>有料職業紹介事業 13-ユ-316964</dd>
+    </dl>
+    <nav class="foot__links">
+      <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社サイト</a>
+      <a href="/guide/">就活ガイド</a>
+      <a href="/terms.html">利用規約</a>
+      <a href="/privacy.html">プライバシーポリシー（人材紹介）</a>
+      <a href="/privacy-ad.html">プライバシーポリシー（求人広告）</a>
+      <a href="https://www.agent-best.net/contact" target="_blank" rel="noopener">お問い合わせ</a>
+    </nav>
+    <nav class="foot__links foot__links--sub">
+      <span>専門ページ</span>
+      <a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PMのキャリア支援</a>
+      <a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへ</a>
+      <a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生向けキャリア支援</a>
+      <a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途（転職）の求人を探す（ハイクラス含む）</a>
+      <a href="https://skill.agent-best.net/" target="_blank" rel="noopener">中途（転職）・手に職をつける求人を探す</a>
+    </nav>
+    <p class="foot__copy">&copy; 株式会社エージェントベスト</p>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://saiyo-media.agent-best.net/" target="_blank" rel="noopener">求人広告代理店（求人媒体の比較・申込）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+</footer>
+
+<!-- スマホでは画面下部に応募ボタンを固定する（body.detail-open で表示される） -->
+<script>
+  /* 検索画面と同じイベント名で GA4 に送る（応募ファネル apply_click → apply_form_open が静的ページからも繋がるように） */
+  document.addEventListener('click', function(e){
+    if(typeof window.gtag !== 'function') return;
+    var a = e.target && e.target.closest && e.target.closest('a[data-apply]');
+    if(a) window.gtag('event','apply_click',{job_id:a.getAttribute('data-apply'), page_path:location.pathname, source:'static'});
+    var l = e.target && e.target.closest && e.target.closest('[data-line-cta]');
+    if(l) window.gtag('event','line_add_friend',{placement:l.getAttribute('data-line-cta'), page_path:location.pathname});
+  }, true);
+</script>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="shinsotsu" data-mode="student" data-label="shinsotsu（新卒・インターンの求人）"></script><!-- ab-chat:end -->
+</body>
+</html>

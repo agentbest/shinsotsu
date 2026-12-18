@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>損益算・料金計算の問題の考え方｜Webテスト非言語を自作例題9問で解説 - エージェントベストジョブ学生</title>
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shinsotsu.agent-best.net/guide/test-nonverbal-cost/">
+<meta name="description" content="損益算は原価・定価・売値・利益を1列に並べ、利益の％は原価、割引の％は定価にかけると整理できます。料金計算は人数や回数の区切りを読み分けるのが要点です。自作の例題9問と練習6問を、検算つきでまとめました。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="エージェントベストジョブ学生">
+<meta property="og:title" content="損益算・料金計算の問題の考え方｜Webテスト非言語を自作例題9問で解説">
+<meta property="og:description" content="損益算は原価・定価・売値・利益を1列に並べ、利益の％は原価、割引の％は定価にかけると整理できます。料金計算は人数や回数の区切りを読み分けるのが要点です。自作の例題9問と練習6問を、検算つきでまとめました。">
+<meta property="og:url" content="https://shinsotsu.agent-best.net/guide/test-nonverbal-cost/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://shinsotsu.agent-best.net/assets/guide/test-nonverbal-cost.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shinsotsu.agent-best.net/assets/guide/test-nonverbal-cost.jpg">
+<!-- 検索画面（index.html）で選んだテーマをこのページでも使う -->
+<script>try{var t=localStorage.getItem("jobsite-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1XXMP8Y1B4');
+</script>
+<!-- 見た目は検索画面と同じ。static-pages.js が template.html の <style> を assets/site.css に書き出している -->
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* この静的ページだけの調整。検索窓・マイページが無いぶん、申し込みボタンを右に寄せる */
+  .topbar__inner .btn-head{margin-left:auto}
+  .detail{padding-top:14px}
+  .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
+  .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
+  .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
+  .rel a:hover{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .rel .co{font-size:12.5px; color:var(--accent); font-weight:700}
+  .rel .m{font-size:12.5px; color:var(--ink-3); margin-top:2px}
+  .rel .m b{font-family:var(--mono); color:var(--ink); font-weight:800}
+  .pd-more{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .pd-more a{font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .dt-open{display:block; margin-top:12px; padding-top:12px; border-top:1px solid var(--line-2); font-size:12.5px; color:var(--ink-3)}
+  .dt-open a{color:var(--accent)}
+</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"損益算・料金計算の問題の考え方｜Webテスト非言語を自作例題9問で解説","description":"損益算は原価・定価・売値・利益を1列に並べ、利益の％は原価、割引の％は定価にかけると整理できます。料金計算は人数や回数の区切りを読み分けるのが要点です。自作の例題9問と練習6問を、検算つきでまとめました。","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"publisher":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"mainEntityOfPage":"https://shinsotsu.agent-best.net/guide/test-nonverbal-cost/","image":"https://shinsotsu.agent-best.net/assets/guide/test-nonverbal-cost.jpg"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://shinsotsu.agent-best.net/"},{"@type":"ListItem","position":2,"name":"就活ガイド","item":"https://shinsotsu.agent-best.net/guide/"},{"@type":"ListItem","position":3,"name":"Webテスト・適性検査","item":"https://shinsotsu.agent-best.net/guide/hub/test/"},{"@type":"ListItem","position":4,"name":"損益算・料金計算の問題の考え方｜Webテスト非言語を自作例題9問で解説"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"原価・定価・売値を、いつも混同してしまいます。どうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"品物が動く順番で覚えてみてください。仕入れたときが原価、値札をつけたときが定価、お客さんが払ったときが売値です。問題文の数字の横に「原」「定」「売」と1文字書いてから計算すると、取り違えに気づきやすくなります。"}},{"@type":"Question","name":"損益算は、方程式を使わないと解けませんか？","acceptedAnswer":{"@type":"Answer","text":"使わなくても解ける問題があります。原価が分かっていれば、順番に計算するだけです。原価が分からないときも、例題3のように「利益の560円が原価の40％」と読めば、わり算で出せます。式のほうが安心なら、xを使ってかまいません。"}},{"@type":"Question","name":"1円未満の端数が出たら、どう処理しますか？","acceptedAnswer":{"@type":"Answer","text":"問題文に「小数点以下は切り捨て」などの指示があれば、それに従います。指示がないのに金額が割り切れないときは、％をかける相手を間違えていないかを先に確かめてください。電卓を使えるかどうかは検査や形式で違うため、Webテストで電卓は使える？も読んでおくと準備しやすくなります。"}}]}]</script>
+<!-- 運営会社＝転職エージェント（有料職業紹介 13-ユ-316964）であることを検索エンジンに示す。コーポレートと同じ @id -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","EmploymentAgency"],"@id":"https://www.agent-best.net/#organization","name":"株式会社エージェントベスト","alternateName":"AGENT BEST","url":"https://www.agent-best.net/","logo":"https://www.agent-best.net/logo.png","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"港区","streetAddress":"六本木4-8-7 嶋田ビル5階"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"有料職業紹介事業許可","credentialCategory":"厚生労働大臣許可","identifier":"13-ユ-316964","recognizedBy":{"@type":"GovernmentOrganization","name":"厚生労働省"}}}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="/" aria-label="エージェントベストジョブ学生 トップ">
+      <img class="brand__mark" src="/assets/mark.png" alt="" aria-hidden="true" width="156" height="120">
+      <span class="brand__txt">
+        <span class="brand__name">エージェントベストジョブ学生</span>
+        <span class="brand__sub">AGENT BEST JOB</span>
+      </span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="/">求人を探す</a>
+      <a href="/guide/">就活ガイド</a>
+      <a href="/apply.html">就活サポート</a>
+    </nav>
+    <a class="btn-head" href="/apply.html" data-apply="guide">
+      <span class="btn-head__long">就活サポートに申し込む</span>
+      <span class="btn-head__short">無料で申し込む</span>
+      <span class="free">無料</span>
+    </a>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくず"><a href="/">ホーム</a><span class="sep">›</span><a href="/guide/">就活ガイド</a><span class="sep">›</span><a href="/guide/hub/test/">Webテスト・適性検査</a><span class="sep">›</span><span class="cur">損益算・料金計算の問題の考え方｜Webテスト非言語を自作例題9問で解説</span></nav>
+
+  <main class="lp"><style>
+  .lp{display:block; padding:10px 0 60px; max-width:900px}
+  .lp h1{margin:8px 0 6px; font-size:clamp(1.3rem,2.6vw,1.7rem); font-weight:800; line-height:1.4}
+  .lp__lead{margin:0 0 14px; color:var(--ink-2); font-size:14.5px}
+  .lp__stats{display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 14px; padding:0; list-style:none; font-size:13px; color:var(--ink-3)}
+  .lp__stats b{font-family:var(--mono); color:var(--ink); font-weight:800; font-size:15px; margin:0 3px}
+  .lp__nav{margin:0 0 18px}
+  .lp__nav p{margin:0 0 6px; font-size:11.5px; letter-spacing:.12em; font-weight:700; color:var(--ink-3)}
+  .lp__pills{display:flex; flex-wrap:wrap; gap:6px}
+  .lp__pills a{font-size:12.5px; padding:5px 11px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink-2); text-decoration:none}
+  .lp__pills a:hover,.lp__pills a[aria-current]{border-color:var(--accent); color:var(--accent)}
+  .lp__pills a b{font-family:var(--mono); color:var(--ink-3); font-weight:600; margin-left:4px}
+  .lp__all{display:flex; justify-content:center; margin:18px 0 4px}
+  .lp__all a{display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:999px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none}
+  .lp__cta{margin-top:26px; padding:20px 22px; border:1px solid var(--line); border-radius:var(--r-card); background:var(--surface-2)}
+  .lp__cta h2{margin:0 0 6px; font-size:16px; font-weight:800}
+  .lp__cta p{margin:0 0 12px; font-size:13.5px; color:var(--ink-2); line-height:1.8}
+  .gd-ctas{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+  .gd-ctas .btn-apply,.gd-ctas .btn-detail,.gd-ctas .line-btn{width:auto; margin:0}
+  .gd-body ul.gd-check{list-style:none; padding-left:.2em}
+  .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
+  .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
+  .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
+  .rel a:hover{color:var(--accent); text-decoration:underline}
+  .rel .co{font-size:12.5px; color:var(--accent); font-weight:700}
+  .rel .m{font-size:12.5px; color:var(--ink-3); margin-top:2px}
+  .rel .m b{font-family:var(--mono); color:var(--ink); font-weight:800}
+  .gd-search{display:flex;gap:8px;margin:0 0 22px}.gd-search input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--surface)}
+  .gd-search button{padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;cursor:pointer}
+  .gd-sec{margin:28px 0}.gd-sec>h2{font-size:18px;margin:0 0 10px}.gd-sub{margin:-4px 0 10px;color:var(--ink-3);font-size:13px}
+  .gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0}
+  .gd-eye{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:14px;margin:0 0 22px;border:1px solid var(--line)}
+  .gd-thumb{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-14px -16px 10px;border-radius:var(--r-card,12px) var(--r-card,12px) 0 0;object-fit:cover}
+  .gd-card{display:block;overflow:hidden;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface);color:var(--ink);text-decoration:none}
+  .gd-card:hover{border-color:var(--accent)}.gd-card h3{font-size:15px;line-height:1.5;margin:4px 0 6px}.gd-card p{margin:0;font-size:13px;color:var(--ink-3);line-height:1.6}
+  .gd-hub{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none}
+  .gd-pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0}.gd-pager a,.gd-pager span{min-width:36px;padding:6px 10px;text-align:center;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink-2)}.gd-pager span{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .gd-art{max-width:760px}.gd-art h1{font-size:clamp(21px,3.4vw,28px);line-height:1.45;margin:6px 0 8px}
+  .gd-meta{font-size:12.5px;color:var(--ink-3);margin:0 0 18px}
+  .gd-toc{margin:0 0 24px;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}.gd-toc ol{margin:6px 0 0;padding-left:1.4em;font-size:14px;line-height:1.9}
+  .gd-body{font-size:16px;line-height:1.95;color:var(--ink)}.gd-body h2{font-size:21px;line-height:1.5;margin:40px 0 14px;padding:0 0 8px;border-bottom:2px solid var(--line)}
+  .gd-body h3{font-size:17.5px;margin:28px 0 10px}.gd-body h4{font-size:16px;margin:22px 0 8px}.gd-body p{margin:0 0 16px}
+  .gd-body ul,.gd-body ol{margin:0 0 18px;padding-left:1.4em}.gd-body li{margin:0 0 6px}
+  .gd-body .gd-tw{overflow-x:auto;margin:0 0 18px}.gd-body table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.7}
+  .gd-body th,.gd-body td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.gd-body th{background:var(--surface-2)}
+  .gd-body blockquote{margin:0 0 18px;padding:10px 16px;border-left:4px solid var(--line);color:var(--ink-2)}
+  .gd-box{margin:22px 0;padding:16px 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}.gd-box p:last-child,.gd-box ul:last-child{margin-bottom:0}
+  .gd-box__label{font-weight:800;font-size:14px;margin:0 0 6px}.gd-box--view{border-color:var(--accent);background:var(--surface)}.gd-box--view .gd-box__label{color:var(--accent)}
+  .gd-box--caution{border-color:#e0a100;background:#fffaf0}.gd-box--caution .gd-box__label{color:#9a6700}
+  .gd-sources{margin:30px 0 0;font-size:13.5px}.gd-sources h2{font-size:15px;margin:0 0 6px}.gd-sources p{color:var(--ink-3);font-size:12.5px}
+  .gd-data{margin:34px 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface-2)}.gd-data h2{font-size:18px;margin:0 0 6px}
+  .gd-data__note{font-size:12.5px;color:var(--ink-3);margin:0 0 12px}.gd-data__more{font-size:14px;margin:10px 0}
+</style><article class="gd-art">
+    <a class="gd-hub" href="/guide/hub/test/">Webテスト・適性検査</a>
+    <h1>損益算・料金計算の問題の考え方｜Webテスト非言語を自作例題9問で解説</h1>
+    <p class="gd-meta">公開 2026-12-12　監修：株式会社エージェントベスト（有料職業紹介 13-ユ-316964）</p>
+    <img class="gd-eye" src="/assets/guide/test-nonverbal-cost.jpg" alt="" width="1200" height="630" fetchpriority="high">
+    <nav class="gd-toc" aria-label="目次"><strong>目次</strong><ol><li><a href="#s1">損益算に出てくる4つの言葉</a></li><li><a href="#s2">損益算の例題5問</a></li><li><a href="#s3">料金計算は「区切りの言葉」を先に読む</a></li><li><a href="#s4">料金計算の例題4問</a></li><li><a href="#s5">式が立たないときの3つの置き方</a></li><li><a href="#s6">練習問題6問</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+    <div class="gd-body">
+<p>損益算は、<strong>原価→定価→売値→利益の順に並べて書き、「利益の％は原価に、割引の％は定価にかける」</strong>と整理すれば解けます。料金計算は、<strong>どこまでが通常の料金で、どこからが割引や追加の料金か</strong>を線で区切るのが先です。どちらも、使う計算は足し算・引き算・かけ算・わり算だけです。</p>
+<p>この記事では、損益算を5問、料金計算を4問、自作の例題で説明します。実際の検査の問題とは関係がなく、答えはすべて別に計算して確かめました。特に断りがなければ、消費税は考えません。「もとにする量」の見つけ方に自信がない人は、先に<a href="/guide/test-nonverbal-percent/">割合・百分率の問題の考え方</a>を読むと進めやすくなります。</p>
+<h2 id="s1">損益算に出てくる4つの言葉</h2>
+<div class="gd-tw"><table><thead><tr><th>言葉</th><th>意味</th><th>求め方</th></tr></thead><tbody><tr><td>原価（仕入れ値）</td><td>品物を仕入れるのにかかった額</td><td>問題文で与えられるか、xと置く</td></tr><tr><td>定価</td><td>最初につけた値段</td><td>原価×（1＋見込んだ利益の割合）</td></tr><tr><td>売値</td><td>実際に売った値段</td><td>定価×（1－割引の割合）</td></tr><tr><td>利益</td><td>もうけ。マイナスなら損失</td><td>売値－原価</td></tr></tbody></table></div>
+<p>間違えやすいのは、同じ「20％」でも、かける相手が違うことです。</p>
+<ul><li>「原価の20％の<strong>利益を見込む</strong>」→ 原価にかける</li><li>「定価の20％<strong>引き</strong>」→ 定価にかける</li></ul>
+<p>そこで、問題を読みながら次の1行を書きます。分からないところは空けておき、埋まる順に計算します。</p>
+<blockquote><p>原価（　　）→ 定価（　　）→ 売値（　　）→ 利益（　　）</p></blockquote>
+<p>問題文に「利益率」という言葉が出てきたら、何に対する割合かを文中で確かめてください。原価に対する割合のことも、売値に対する割合のこともあるからです。</p>
+<h2 id="s2">損益算の例題5問</h2>
+<h3>例題1：順番に計算する</h3>
+<blockquote><p>原価800円の品物に、原価の25％の利益を見込んで定価をつけた。売れなかったので、定価の15％引きで売った。利益はいくらか。</p></blockquote>
+<ul><li>定価：800×1.25＝1,000円</li><li>売値：1,000×0.85＝850円</li><li>利益：850－800＝50円</li></ul>
+<p><strong>答え：50円</strong></p>
+<p>「25％から15％を引いて、利益は原価の10％」と考えると80円になり、合いません。25％は原価、15％は定価がもとなので、<strong>そのまま引き算はできない</strong>のです。</p>
+<h3>例題2：金額が1つも出てこない</h3>
+<blockquote><p>ある品物を、定価の20％引きで売っても、原価の8％の利益が出るようにしたい。定価は、原価の何％増しにすればよいか。</p></blockquote>
+<p>金額がないときは、原価を1とします。定価を、原価のx倍とします。</p>
+<ul><li>売値を2通りで表す：x×0.8 と 1×1.08</li><li>x×0.8＝1.08、x＝1.35</li></ul>
+<p><strong>答え：35％増し</strong></p>
+<p>検算として原価を1,000円とすると、定価1,350円、売値1,080円、利益80円で、原価の8％です。28％増し（20＋8）とするのは、足せない％を足した誤りです。</p>
+<h3>例題3：値引きが「円」で書かれている</h3>
+<blockquote><p>ある品物に、原価の40％の利益を見込んで定価をつけ、定価から300円引いて売ったところ、利益は260円だった。原価はいくらか。</p></blockquote>
+<p>原価をx円とします。</p>
+<ul><li>定価：1.4x円</li><li>売値：1.4x－300円</li><li>利益：1.4x－300－x＝260</li><li>0.4x＝560、x＝1,400</li></ul>
+<p><strong>答え：1,400円</strong></p>
+<p>定価1,960円、売値1,660円、利益260円となり、合っています。値引きしなければ利益は560円だった、と読むと、式を立てなくても560÷0.4で出せます。</p>
+<h3>例題4：途中で値下げして売る</h3>
+<blockquote><p>1個500円の品物を120個仕入れた。1個700円で80個売れたので、残りの40個は700円の30％引きにして、すべて売り切った。利益は全部でいくらか。また、それは仕入れた総額の何％か。</p></blockquote>
+<p>個数が出てきたら、1個ずつではなく<strong>総額どうし</strong>で比べます。</p>
+<div class="gd-tw"><table><thead><tr><th></th><th>1個の値段</th><th>個数</th><th>合計</th></tr></thead><tbody><tr><td>仕入れ</td><td>500円</td><td>120個</td><td>60,000円</td></tr><tr><td>はじめの売上</td><td>700円</td><td>80個</td><td>56,000円</td></tr><tr><td>値下げ後の売上</td><td>490円</td><td>40個</td><td>19,600円</td></tr></tbody></table></div>
+<ul><li>利益：56,000＋19,600－60,000＝15,600円</li><li>割合：15,600÷60,000＝0.26</li></ul>
+<p><strong>答え：15,600円、26％</strong></p>
+<p>値下げ後は1個につき10円の損ですが、全体では利益が残ります。もし40個が売れ残ったなら、売上は56,000円だけで、4,000円の損失です。<strong>売れ残った分の仕入れ値も引く</strong>ことを忘れないようにします。</p>
+<h3>例題5：売値は同じでも、原価が違う</h3>
+<blockquote><p>2つの品物を、どちらも3,000円で売った。一方は原価の25％の利益、もう一方は原価の20％の損失だった。2つ合わせると、利益または損失はいくらか。</p></blockquote>
+<p>売値が同じでも、原価は違います。それぞれ逆算します。</p>
+<ul><li>利益が出た品物の原価：3,000÷1.25＝2,400円</li><li>損失が出た品物の原価：3,000÷0.8＝3,750円</li><li>原価の合計：6,150円、売値の合計：6,000円</li></ul>
+<p><strong>答え：150円の損失</strong></p>
+<p>「25％もうけて20％損したのだから、合わせれば利益」と感じますが、損をした品物のほうが原価が高いため、逆の結果になります。</p>
+<aside class="gd-box gd-box--point"><p class="gd-box__label">ポイント</p><ul><li>利益の％は原価、割引の％は定価にかける</li><li>金額がなければ、原価を1か1,000円と置く</li><li>個数があれば、総売上－総仕入れで計算する</li><li>％どうしは、もとが違えば足し引きできない</li></ul></aside>
+<h2 id="s3">料金計算は「区切りの言葉」を先に読む</h2>
+<p>料金の問題では、計算の前に条件を読み違えることがあります。次の言葉に印をつけてください。</p>
+<div class="gd-tw"><table><thead><tr><th>言葉</th><th>30人ちょうどは入る？</th><th>読み方</th></tr></thead><tbody><tr><td>30人以上</td><td>入る</td><td>30人、31人、32人…</td></tr><tr><td>30人を超えると</td><td>入らない</td><td>31人から</td></tr><tr><td>30人未満</td><td>入らない</td><td>29人まで</td></tr><tr><td>30人以下・30人まで</td><td>入る</td><td>30人まで</td></tr></tbody></table></div>
+<p>もう一つ大切なのが、割引が<strong>全員分にかかるのか、超えた分だけにかかるのか</strong>です。例題6で、2つを並べて比べます。</p>
+<h2 id="s4">料金計算の例題4問</h2>
+<h3>例題6：団体割引の2つの形</h3>
+<blockquote><p>入館料が1人600円の施設がある。45人で入るときの合計を、次の2つの場合で求めよ。(1) 30人を超えた分の人数だけ、1人20％引きになる。(2) 30人以上の団体は、全員が20％引きになる。</p></blockquote>
+<p>割引後の1人分は、600×0.8＝480円です。</p>
+<ul><li>(1) 600×30＋480×15＝18,000＋7,200＝25,200円</li><li>(2) 480×45＝21,600円</li></ul>
+<p><strong>答え：(1) 25,200円、(2) 21,600円</strong></p>
+<p>(2)の形では、人数が30人に少し足りないとき、30人分を払ったほうが安くなることがあります。30人分は480×30＝14,400円で、これは600円の24人分と同じ額です。したがって、30人分として払うことが認められているなら、<strong>25人から29人までは30人分を払うほうが安い</strong>と分かります。</p>
+<h3>例題7：どちらのプランが安いか</h3>
+<blockquote><p>ある貸し自転車には、基本料1,200円と1回150円のプランアと、基本料2,400円と1回90円のプランイがある。プランイのほうが安くなるのは、何回以上使ったときか。</p></blockquote>
+<p>基本料の差を、1回ごとの差で埋めていくと考えます。</p>
+<ul><li>基本料の差：2,400－1,200＝1,200円</li><li>1回ごとの差：150－90＝60円</li><li>1,200÷60＝20回で、同じ額になる</li></ul>
+<p><strong>答え：21回以上</strong></p>
+<p>20回のときは、どちらも4,200円です。「安くなる」のは、その次の21回からです。聞かれているのが「同じになる回数」なのか「安くなる回数」なのかで、答えが1つずれます。</p>
+<h3>例題8：分けて払う</h3>
+<blockquote><p>旅行の代金を、申込時に総額の1/4、出発の前に残りの2/5を払い、その残りを3回に等しく分けて払う。3回に分けた1回分は、総額のどれだけにあたるか。</p></blockquote>
+<p>総額を1として、払うたびに<strong>残り</strong>を書きます。</p>
+<div class="gd-tw"><table><thead><tr><th>払う時</th><th>払う分</th><th>残り</th></tr></thead><tbody><tr><td>申込時</td><td>1/4</td><td>3/4</td></tr><tr><td>出発の前</td><td>3/4×2/5＝3/10</td><td>3/4－3/10＝9/20</td></tr><tr><td>3回のうち1回</td><td>9/20÷3＝3/20</td><td>―</td></tr></tbody></table></div>
+<p><strong>答え：3/20</strong></p>
+<p>合計を確かめると、1/4＋3/10＋3/20×3＝5/20＋6/20＋9/20＝1です。2つ目の2/5を総額にかけてしまうのが、ここでの誤りの例です。「残りの」という言葉に線を引いておきましょう。</p>
+<h3>例題9：立て替えた分を精算する</h3>
+<blockquote><p>甲・乙・丙の3人で出かけ、昼食代4,500円を甲が、交通費2,700円を乙が、3人分まとめて払った。3人の負担を同じにするには、丙は甲と乙にいくらずつ渡せばよいか。</p></blockquote>
+<ul><li>合計：4,500＋2,700＝7,200円</li><li>1人の負担：7,200÷3＝2,400円</li><li>甲は4,500－2,400＝2,100円を受け取る</li><li>乙は2,700－2,400＝300円を受け取る</li></ul>
+<p><strong>答え：甲に2,100円、乙に300円</strong></p>
+<p>丙が渡す額は合わせて2,400円で、1人の負担と一致します。<strong>受け取る額の合計と、渡す額の合計が等しいか</strong>を見れば、検算になります。貸し借りがもともとある問題では、その額も加えて同じ表にします。</p>
+<aside class="gd-box gd-box--view"><p class="gd-box__label">エージェントベストの見解</p><p>料金の問題で身につく「どこまで含む額なのか」「どの条件から変わるのか」を読む習慣は、求人票の給与や手当の欄を読むときにも役立ちます。額だけを見ず、内訳と条件に線を引いて読むことをおすすめします。手当の対象になる条件など、求人票に書かれていないことは、ご質問いただければ企業に確認できます。</p></aside>
+<h2 id="s5">式が立たないときの3つの置き方</h2>
+<div class="gd-tw"><table><thead><tr><th>問題のようす</th><th>置き方</th><th>例題</th></tr></thead><tbody><tr><td>％だけで、金額がない</td><td>原価や総額を1、または1,000円と置く</td><td>2・8</td></tr><tr><td>利益の額だけが分かっている</td><td>原価をxと置き、売値－原価の式にする</td><td>3</td></tr><tr><td>2つの料金を比べる</td><td>固定の額の差と、1回ごとの差に分ける</td><td>7</td></tr></tbody></table></div>
+<p>選択肢がある形式なら、選択肢の値を当てはめて確かめる方法もあります。例題3なら、原価1,400円を入れて利益が260円になるかを見るだけです。条件が3つ以上あって式が長くなるときは、<a href="/guide/test-nonverbal-equation/">推論と方程式の問題の考え方</a>の整理の仕方が使えます。</p>
+<h2 id="s6">練習問題6問</h2>
+<ol><li>原価1,500円の品物に20％の利益を見込んで定価をつけ、定価の10％引きで売った。利益はいくらか。</li><li>定価2,000円の品物を15％引きで売ると、原価の25％の利益が出る。原価はいくらか。</li><li>定価の20％引きで売ると、利益も損失も出ない。定価は、原価の何％の利益を見込んでつけたか。</li><li>1人800円の体験教室で、20人を超えた分は半額になる。26人の合計はいくらか。</li><li>代金の2/5を先に払い、残りを6回に等しく分ける。1回分は代金のどれだけか。</li><li>1回300円の施設で、900円の会員証を買うと1回180円になる。会員証を買うほうが安くなるのは、何回以上使ったときか。</li></ol>
+<p><strong>答えと式</strong></p>
+<div class="gd-tw"><table><thead><tr><th>問題</th><th>式</th><th>答え</th></tr></thead><tbody><tr><td>1</td><td>1,500×1.2×0.9－1,500</td><td>120円</td></tr><tr><td>2</td><td>2,000×0.85÷1.25</td><td>1,360円</td></tr><tr><td>3</td><td>1÷0.8＝1.25</td><td>25％</td></tr><tr><td>4</td><td>800×20＋400×6</td><td>18,400円</td></tr><tr><td>5</td><td>3/5÷6</td><td>1/10</td></tr><tr><td>6</td><td>900÷(300－180)＝7.5</td><td>8回以上</td></tr></tbody></table></div>
+<p>6は割り切れません。7回では会員証つきが2,160円、会員証なしが2,100円、8回では2,340円と2,400円なので、8回から安くなります。境目の前後を実際に計算すると、切り上げか切り捨てかで迷いません。</p>
+<aside class="gd-box gd-box--view"><p class="gd-box__label">エージェントベストの見解</p><p>受ける検査がまだ決まっていない時期は、割合、損益算、料金計算のように、同じ考え方でつながる分野をまとめて練習することをおすすめします。解けなかった問題は、計算の誤りか、条件の読み違いかを分けて書き残すと、次に直す所がはっきりします。</p></aside>
+<h2 id="s7">よくある質問</h2>
+<h3>原価・定価・売値を、いつも混同してしまいます。どうすればいいですか？</h3>
+<p>品物が動く順番で覚えてみてください。仕入れたときが原価、値札をつけたときが定価、お客さんが払ったときが売値です。問題文の数字の横に「原」「定」「売」と1文字書いてから計算すると、取り違えに気づきやすくなります。</p>
+<h3>損益算は、方程式を使わないと解けませんか？</h3>
+<p>使わなくても解ける問題があります。原価が分かっていれば、順番に計算するだけです。原価が分からないときも、例題3のように「利益の560円が原価の40％」と読めば、わり算で出せます。式のほうが安心なら、xを使ってかまいません。</p>
+<h3>1円未満の端数が出たら、どう処理しますか？</h3>
+<p>問題文に「小数点以下は切り捨て」などの指示があれば、それに従います。指示がないのに金額が割り切れないときは、％をかける相手を間違えていないかを先に確かめてください。電卓を使えるかどうかは検査や形式で違うため、<a href="/guide/test-home-calculator/">Webテストで電卓は使える？</a>も読んでおくと準備しやすくなります。</p>
+    </div>
+    
+  </article>
+  <section class="gd-data" aria-label="募集中の求人">
+      <h2>募集中の新卒・インターン求人</h2>
+      <p class="gd-data__note">2026-12-18時点でエージェントベストジョブ学生に掲載中の求人です（毎朝更新）。</p>
+      <ul class="lp__stats"><li>新卒<b>193</b>件</li><li>インターン<b>58</b>件</li><li><b>126</b>社が募集中</li></ul>
+      <ul class="rel"><li><span class="co">ミルーム株式会社</span><a href="/job/rec1AINRdKUiZZW6T/">【2026新卒採用】映像制作コース</a><div class="m"><b>応相談</b> ・ 新卒</div></li><li><span class="co">株式会社ワクト</span><a href="/job/recP8TkSMmYbXUYOc/">【新卒】エンジニア</a><div class="m"><b>328〜360万円</b> ・ 新卒</div></li><li><span class="co">株式会社マイクロニティ</span><a href="/job/rechBrFeTIIqKdHNK/">【新卒】28卒／投資戦略室</a><div class="m"><b>応相談</b> ・ 新卒</div></li><li><span class="co">株式会社TWOSTONE&amp;Sons</span><a href="/job/rec4QN9lMsy4yE3cO/">第2新卒オープンポジション（25卒/26卒）</a><div class="m"><b>324〜420万円</b> ・ 新卒</div></li></ul>
+      <div class="lp__all"><a href="/">新卒・インターンの求人をすべて見る →</a></div>
+    </section>
+  <div class="lp__cta"><h2>就活の進め方や企業選びを、面談で一緒に考えませんか</h2><p>エントリーする企業の選び方や、いま募集中の新卒・インターン求人について、オンラインまたはお電話でご相談いただけます。サイトに載せていない求人も含めて、ご希望を伺ってお探しします。ご利用は無料です（手数料は採用企業負担）。</p>
+      <div class="gd-ctas"><a class="btn-apply" href="/apply.html" data-apply="guide">就活サポートに申し込む（無料）</a><a class="btn-detail" href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener">まず話だけ聞いてみる</a><a class="line-btn" href="https://line.me/R/ti/p/@697nxhbt?oat_content=url&amp;ts=08302134" target="_blank" rel="noopener noreferrer" data-line-cta="guide"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>LINEで相談する</span></a></div></div>
+  <section class="gd-sec"><h2>あわせて読みたい</h2><div class="gd-grid"><a class="gd-card" href="/guide/test-nonverbal-percent/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-percent.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>割合・百分率の問題の考え方｜Webテスト非言語の基本を自作例題で解説</h3><p>割合の問題は「もとにする量」を見つければ、かけ算かわり算かが決まります。増減、逆算、割合の割合、ポイントとの違い、食塩水、内訳が変わる問題まで、検算つきの自作の例題8問と練習6問で考え方を整理しました。</p></a><a class="gd-card" href="/guide/test-nonverbal-basics/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-basics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>非言語分野とは？Webテストの計算・図表問題の基本を自作の例題で解説</h3><p>非言語分野は、Webテストの中で割合・速さ・集合・場合の数・図表の読み取りなど、数学的な考え方を問う分野です。扱う内容と解き方の基本の考え方を、自作の例題8問とその検算つきで整理しました。</p></a><a class="gd-card" href="/guide/test-nonverbal-equation/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-equation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>推論と方程式の問題の考え方｜条件の整理の仕方を自作例題10問で解説</h3><p>推論は、条件を記号に直し、いちばん強い条件から図や表に置き、残った場合をすべて書き出せば解けます。方程式は、何をxと置くかと、等しいものを探すことが先です。検算つきの自作例題10問と練習6問で整理の仕方を説明します。</p></a><a class="gd-card" href="/guide/test-nonverbal-chart/"><img class="gd-thumb" src="/assets/guide/test-nonverbal-chart.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>図表の読み取り問題のコツ｜素早く数値を拾う読み方を自作例題で解説</h3><p>図表の読み取りは、表を全部見る前に問いを読み、使う行と列、単位、もとにする量を決めると速くなります。増加率、構成比、1人あたり、空欄の計算、表から言えることの見分け方まで、検算つきの自作例題と練習で整理しました。</p></a><a class="gd-card" href="/guide/test-home-calculator/"><img class="gd-thumb" src="/assets/guide/test-home-calculator.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>Webテストで電卓は使える？使えるときの準備と使い方・当日の注意点</h3><p>Webテストで電卓が使えるかどうかは、テストの形式や企業の案内によって違います。まず受検の案内を読み、使えるなら操作に慣れた電卓を手元に用意し、使えないなら筆算の練習をしておくのが基本です。選び方・練習の例題・当日の注意点をまとめました。</p></a><a class="gd-card" href="/guide/test-anxiety/"><img class="gd-thumb" src="/assets/guide/test-anxiety.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">Webテスト・適性検査</span><h3>Webテスト本番で緊張しないために｜前日の夜から開始直後までの過ごし方</h3><p>Webテスト本番の緊張は、なくそうとするより、直前にすることを減らし「緊張していても進める決めごと」を用意すると扱いやすくなります。前日の夜・受ける前・開始直後・途中で焦ったときの動き方と、自宅とテストセンターの違いを紹介します。</p></a></div></section>
+  <p class="gd-data__more"><a href="/guide/hub/test/">Webテスト・適性検査の記事をもっと見る →</a>　<a href="/guide/">就活ガイドのトップへ →</a></p>
+  <nav class="lp__nav" aria-label="就活の始め方・スケジュール"><p>就活の始め方・スケジュール</p><div class="lp__pills"><a href="/guide/hub/start/">就活の始め方・全体像<b>35</b></a><a href="/guide/hub/schedule/">時期別のやること<b>44</b></a><a href="/guide/hub/worry/">就活の悩み・不安<b>81</b></a><a href="/guide/hub/balance/">学業・お金・生活との両立<b>30</b></a></div></nav><nav class="lp__nav" aria-label="自己分析・企業選び"><p>自己分析・企業選び</p><div class="lp__pills"><a href="/guide/hub/self/">自己分析<b>61</b></a><a href="/guide/hub/axis/">就活の軸・企業選び<b>44</b></a><a href="/guide/hub/industry-basics/">業界研究の進め方<b>31</b></a><a href="/guide/hub/company/">企業研究<b>51</b></a><a href="/guide/hub/jobtype-basics/">職種研究の進め方<b>26</b></a></div></nav><nav class="lp__nav" aria-label="インターン・説明会・OB訪問"><p>インターン・説明会・OB訪問</p><div class="lp__pills"><a href="/guide/hub/intern/">インターンシップ<b>82</b></a><a href="/guide/hub/event/">説明会・就活イベント<b>31</b></a><a href="/guide/hub/obog/">OB・OG訪問<b>40</b></a></div></nav><nav class="lp__nav" aria-label="ES・書類"><p>ES・書類</p><div class="lp__pills"><a href="/guide/hub/es/">エントリーシート<b>83</b></a><a href="/guide/hub/gakuchika/">ガクチカ<b>71</b></a><a href="/guide/hub/pr/">自己PR<b>72</b></a><a href="/guide/hub/motive/">志望動機<b>47</b></a><a href="/guide/hub/resume/">履歴書・証明写真・書類<b>32</b></a></div></nav><nav class="lp__nav" aria-label="Webテスト・GD・面接"><p>Webテスト・GD・面接</p><div class="lp__pills"><a href="/guide/hub/test/" aria-current="true">Webテスト・適性検査<b>63</b></a><a href="/guide/hub/gd/">グループディスカッション<b>40</b></a><a href="/guide/hub/interview/">面接の基本<b>61</b></a><a href="/guide/hub/iq/">面接の質問と答え方<b>152</b></a><a href="/guide/hub/online/">オンライン面接・録画面接<b>25</b></a></div></nav><nav class="lp__nav" aria-label="就活マナー"><p>就活マナー</p><div class="lp__pills"><a href="/guide/hub/mail/">メール・連絡のマナー<b>49</b></a><a href="/guide/hub/phone/">電話のマナー<b>20</b></a><a href="/guide/hub/dress/">服装・身だしなみ<b>30</b></a><a href="/guide/hub/manner/">訪問・会話のマナー<b>31</b></a></div></nav><nav class="lp__nav" aria-label="内定・入社まで"><p>内定・入社まで</p><div class="lp__pills"><a href="/guide/hub/naitei/">内定・承諾・辞退<b>68</b></a><a href="/guide/hub/offerdoc/">求人票・労働条件の読み方<b>53</b></a><a href="/guide/hub/nyusha/">内定後〜入社準備<b>50</b></a></div></nav><nav class="lp__nav" aria-label="業界別の就活"><p>業界別の就活</p><div class="lp__pills"><a href="/guide/hub/ind-it-web/">IT・Web業界<b>12</b></a><a href="/guide/hub/ind-sier/">SIer・ITサービス業界<b>12</b></a><a href="/guide/hub/ind-consulting/">コンサル業界<b>12</b></a><a href="/guide/hub/ind-hr/">人材業界<b>12</b></a><a href="/guide/hub/ind-advertising/">広告業界<b>12</b></a><a href="/guide/hub/ind-media/">マスコミ・出版業界<b>12</b></a><a href="/guide/hub/ind-entertainment/">エンタメ・ゲーム業界<b>12</b></a><a href="/guide/hub/ind-trading/">商社業界<b>12</b></a><a href="/guide/hub/ind-bank/">銀行業界<b>12</b></a><a href="/guide/hub/ind-securities/">証券業界<b>12</b></a><a href="/guide/hub/ind-insurance/">保険業界<b>12</b></a><a href="/guide/hub/ind-nonbank/">カード・リース業界<b>12</b></a><a href="/guide/hub/ind-realestate/">不動産業界<b>12</b></a><a href="/guide/hub/ind-construction/">建設業界<b>12</b></a><a href="/guide/hub/ind-housing/">住宅業界<b>12</b></a><a href="/guide/hub/ind-auto/">自動車業界<b>12</b></a><a href="/guide/hub/ind-electronics/">電機・電子部品業界<b>12</b></a><a href="/guide/hub/ind-machinery/">機械業界<b>12</b></a><a href="/guide/hub/ind-chemical/">化学・素材業界<b>12</b></a><a href="/guide/hub/ind-food/">食品・飲料業界<b>12</b></a><a href="/guide/hub/ind-consumer/">日用品・化粧品業界<b>12</b></a><a href="/guide/hub/ind-pharma/">医薬品・医療機器業界<b>12</b></a><a href="/guide/hub/ind-healthcare/">医療・福祉業界<b>12</b></a><a href="/guide/hub/ind-energy/">エネルギー業界<b>12</b></a><a href="/guide/hub/ind-transport/">運輸・物流業界<b>12</b></a><a href="/guide/hub/ind-telecom/">通信業界<b>12</b></a><a href="/guide/hub/ind-retail/">小売業界<b>12</b></a><a href="/guide/hub/ind-apparel/">アパレル業界<b>12</b></a><a href="/guide/hub/ind-food-service/">外食業界<b>12</b></a><a href="/guide/hub/ind-hotel-travel/">ホテル・旅行業界<b>12</b></a><a href="/guide/hub/ind-education/">教育業界<b>12</b></a></div></nav><nav class="lp__nav" aria-label="職種別の就活"><p>職種別の就活</p><div class="lp__pills"><a href="/guide/hub/job-sales/">営業職<b>10</b></a><a href="/guide/hub/job-engineer/">ITエンジニア<b>10</b></a><a href="/guide/hub/job-data/">データサイエンティスト<b>10</b></a><a href="/guide/hub/job-marketing/">マーケティング職<b>10</b></a><a href="/guide/hub/job-planning/">企画職・事業開発<b>10</b></a><a href="/guide/hub/job-hr/">人事職<b>10</b></a><a href="/guide/hub/job-accounting/">経理・財務職<b>10</b></a><a href="/guide/hub/job-general/">総合職<b>10</b></a><a href="/guide/hub/job-consultant/">コンサルタント職<b>10</b></a><a href="/guide/hub/job-cs/">カスタマーサクセス<b>10</b></a><a href="/guide/hub/job-career-advisor/">キャリアアドバイザー<b>10</b></a><a href="/guide/hub/job-designer/">デザイナー職<b>10</b></a><a href="/guide/hub/job-editor/">編集・ライター職<b>10</b></a><a href="/guide/hub/job-rnd/">研究・開発職<b>10</b></a><a href="/guide/hub/job-mfg-engineer/">設計・生産技術職<b>10</b></a><a href="/guide/hub/job-sekou/">施工管理職<b>10</b></a><a href="/guide/hub/job-clerk/">一般職・事務職<b>10</b></a><a href="/guide/hub/job-pdm/">プロダクトマネージャー<b>10</b></a><a href="/guide/hub/job-legal/">法務職<b>10</b></a><a href="/guide/hub/job-creator/">映像・クリエイター職<b>10</b></a></div></nav><nav class="lp__nav" aria-label="学部・状況別の就活"><p>学部・状況別の就活</p><div class="lp__pills"><a href="/guide/hub/faculty/">学部・専攻別<b>90</b></a><a href="/guide/hub/grad-school/">大学院生の就活<b>25</b></a><a href="/guide/hub/situation/">状況別の就活<b>39</b></a></div></nav></main>
+</div>
+
+<footer class="site-foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <img class="foot__logo foot__logo--light" src="/assets/logo.png" alt="株式会社エージェントベスト" width="508" height="120">
+      <img class="foot__logo foot__logo--dark" src="/assets/logo-white.png" alt="" aria-hidden="true" width="508" height="120">
+      <strong>エージェントベストジョブ学生</strong>
+      <span>人材紹介サービス「エージェントベスト」が運営しています。ご利用はすべて無料です（紹介手数料は採用企業からいただきます）。</span>
+    </div>
+    <dl class="foot__meta">
+      <dt>運営会社</dt><dd>株式会社エージェントベスト</dd>
+      <dt>所在地</dt><dd>東京都港区六本木4-8-7 嶋田ビル5階</dd>
+      <dt>許可番号</dt><dd>有料職業紹介事業 13-ユ-316964</dd>
+    </dl>
+    <nav class="foot__links">
+      <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社サイト</a>
+      <a href="/guide/">就活ガイド</a>
+      <a href="/terms.html">利用規約</a>
+      <a href="/privacy.html">プライバシーポリシー（人材紹介）</a>
+      <a href="/privacy-ad.html">プライバシーポリシー（求人広告）</a>
+      <a href="https://www.agent-best.net/contact" target="_blank" rel="noopener">お問い合わせ</a>
+    </nav>
+    <nav class="foot__links foot__links--sub">
+      <span>専門ページ</span>
+      <a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PMのキャリア支援</a>
+      <a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへ</a>
+      <a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生向けキャリア支援</a>
+      <a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途（転職）の求人を探す（ハイクラス含む）</a>
+      <a href="https://skill.agent-best.net/" target="_blank" rel="noopener">中途（転職）・手に職をつける求人を探す</a>
+    </nav>
+    <p class="foot__copy">&copy; 株式会社エージェントベスト</p>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://saiyo-media.agent-best.net/" target="_blank" rel="noopener">求人広告代理店（求人媒体の比較・申込）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+</footer>
+
+<!-- スマホでは画面下部に応募ボタンを固定する（body.detail-open で表示される） -->
+<script>
+  /* 検索画面と同じイベント名で GA4 に送る（応募ファネル apply_click → apply_form_open が静的ページからも繋がるように） */
+  document.addEventListener('click', function(e){
+    if(typeof window.gtag !== 'function') return;
+    var a = e.target && e.target.closest && e.target.closest('a[data-apply]');
+    if(a) window.gtag('event','apply_click',{job_id:a.getAttribute('data-apply'), page_path:location.pathname, source:'static'});
+    var l = e.target && e.target.closest && e.target.closest('[data-line-cta]');
+    if(l) window.gtag('event','line_add_friend',{placement:l.getAttribute('data-line-cta'), page_path:location.pathname});
+  }, true);
+</script>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="shinsotsu" data-mode="student" data-label="shinsotsu（新卒・インターンの求人）"></script><!-- ab-chat:end -->
+</body>
+</html>

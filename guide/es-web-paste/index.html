@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>WebのESはコピペしていい？文字化け・改行・空白のずれを防ぐ貼り付け方 - エージェントベストジョブ学生</title>
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shinsotsu.agent-best.net/guide/es-web-paste/">
+<meta name="description" content="自分で書いた原稿をWebのESに貼り付けるのはかまいません。飾りのない文字に直してから貼り、改行・空白・記号・字数・最後の一文を画面で確かめます。起きやすいずれと直し方、字数の数え比べ、避けたい文字の一覧を紹介します。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="エージェントベストジョブ学生">
+<meta property="og:title" content="WebのESはコピペしていい？文字化け・改行・空白のずれを防ぐ貼り付け方">
+<meta property="og:description" content="自分で書いた原稿をWebのESに貼り付けるのはかまいません。飾りのない文字に直してから貼り、改行・空白・記号・字数・最後の一文を画面で確かめます。起きやすいずれと直し方、字数の数え比べ、避けたい文字の一覧を紹介します。">
+<meta property="og:url" content="https://shinsotsu.agent-best.net/guide/es-web-paste/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://shinsotsu.agent-best.net/assets/guide/es-web-paste.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shinsotsu.agent-best.net/assets/guide/es-web-paste.jpg">
+<!-- 検索画面（index.html）で選んだテーマをこのページでも使う -->
+<script>try{var t=localStorage.getItem("jobsite-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1XXMP8Y1B4');
+</script>
+<!-- 見た目は検索画面と同じ。static-pages.js が template.html の <style> を assets/site.css に書き出している -->
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  /* この静的ページだけの調整。検索窓・マイページが無いぶん、申し込みボタンを右に寄せる */
+  .topbar__inner .btn-head{margin-left:auto}
+  .detail{padding-top:14px}
+  .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
+  .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
+  .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
+  .rel a:hover{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .rel .co{font-size:12.5px; color:var(--accent); font-weight:700}
+  .rel .m{font-size:12.5px; color:var(--ink-3); margin-top:2px}
+  .rel .m b{font-family:var(--mono); color:var(--ink); font-weight:800}
+  .pd-more{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .pd-more a{font-size:13px; color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+  .dt-open{display:block; margin-top:12px; padding-top:12px; border-top:1px solid var(--line-2); font-size:12.5px; color:var(--ink-3)}
+  .dt-open a{color:var(--accent)}
+</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"WebのESはコピペしていい？文字化け・改行・空白のずれを防ぐ貼り付け方","description":"自分で書いた原稿をWebのESに貼り付けるのはかまいません。飾りのない文字に直してから貼り、改行・空白・記号・字数・最後の一文を画面で確かめます。起きやすいずれと直し方、字数の数え比べ、避けたい文字の一覧を紹介します。","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"publisher":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"mainEntityOfPage":"https://shinsotsu.agent-best.net/guide/es-web-paste/","image":"https://shinsotsu.agent-best.net/assets/guide/es-web-paste.jpg"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://shinsotsu.agent-best.net/"},{"@type":"ListItem","position":2,"name":"就活ガイド","item":"https://shinsotsu.agent-best.net/guide/"},{"@type":"ListItem","position":3,"name":"エントリーシート","item":"https://shinsotsu.agent-best.net/guide/hub/es/"},{"@type":"ListItem","position":4,"name":"WebのESはコピペしていい？文字化け・改行・空白のずれを防ぐ貼り付け方"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"貼り付けたことは、会社に分かりますか。","acceptedAnswer":{"@type":"Answer","text":"画面の作りは会社によって違い、外からは分かりません。自分で書いた文章を、手元の原稿から貼ることを気にする必要はありません。画面の注意書きに「直接入力してください」などの指定があるなら、それに従います。心配するよりも、設問とずれた文や、ほかの会社の名前が残っていないかを見直すことに時間を使いましょう。"}},{"@type":"Question","name":"段落の初めは、一文字あけたほうがよいですか。","acceptedAnswer":{"@type":"Answer","text":"指定がなければ、どちらでもかまいません。あけた空白が字数に入る画面もあるので、Webの入力欄では、あけずに書くと数えやすくなります。大切なのは、設問ごとにそろえることです。1問目だけ字下げがあり、2問目にはない、という形になっていないかを見てください。"}},{"@type":"Question","name":"提出したあとで、改行の乱れに気づきました。","acceptedAnswer":{"@type":"Answer","text":"文の意味が通じるなら、そのままでも内容は読めます。修正できる画面なら、締切までに直しましょう。直せない場合は、後ろの文が切れている、別の設問の答えを貼っているなど、内容に関わるときに、窓口へ差し替えができるかを相談します。見た目の小さなずれは、次の会社の提出前の確認に一行足して、くり返さないようにすれば足ります。"}}]}]</script>
+<!-- 運営会社＝転職エージェント（有料職業紹介 13-ユ-316964）であることを検索エンジンに示す。コーポレートと同じ @id -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","EmploymentAgency"],"@id":"https://www.agent-best.net/#organization","name":"株式会社エージェントベスト","alternateName":"AGENT BEST","url":"https://www.agent-best.net/","logo":"https://www.agent-best.net/logo.png","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"港区","streetAddress":"六本木4-8-7 嶋田ビル5階"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"有料職業紹介事業許可","credentialCategory":"厚生労働大臣許可","identifier":"13-ユ-316964","recognizedBy":{"@type":"GovernmentOrganization","name":"厚生労働省"}}}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="/" aria-label="エージェントベストジョブ学生 トップ">
+      <img class="brand__mark" src="/assets/mark.png" alt="" aria-hidden="true" width="156" height="120">
+      <span class="brand__txt">
+        <span class="brand__name">エージェントベストジョブ学生</span>
+        <span class="brand__sub">AGENT BEST JOB</span>
+      </span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="/">求人を探す</a>
+      <a href="/guide/">就活ガイド</a>
+      <a href="/apply.html">就活サポート</a>
+    </nav>
+    <a class="btn-head" href="/apply.html" data-apply="guide">
+      <span class="btn-head__long">就活サポートに申し込む</span>
+      <span class="btn-head__short">無料で申し込む</span>
+      <span class="free">無料</span>
+    </a>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくず"><a href="/">ホーム</a><span class="sep">›</span><a href="/guide/">就活ガイド</a><span class="sep">›</span><a href="/guide/hub/es/">エントリーシート</a><span class="sep">›</span><span class="cur">WebのESはコピペしていい？文字化け・改行・空白のずれを防ぐ貼り付け方</span></nav>
+
+  <main class="lp"><style>
+  .lp{display:block; padding:10px 0 60px; max-width:900px}
+  .lp h1{margin:8px 0 6px; font-size:clamp(1.3rem,2.6vw,1.7rem); font-weight:800; line-height:1.4}
+  .lp__lead{margin:0 0 14px; color:var(--ink-2); font-size:14.5px}
+  .lp__stats{display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 14px; padding:0; list-style:none; font-size:13px; color:var(--ink-3)}
+  .lp__stats b{font-family:var(--mono); color:var(--ink); font-weight:800; font-size:15px; margin:0 3px}
+  .lp__nav{margin:0 0 18px}
+  .lp__nav p{margin:0 0 6px; font-size:11.5px; letter-spacing:.12em; font-weight:700; color:var(--ink-3)}
+  .lp__pills{display:flex; flex-wrap:wrap; gap:6px}
+  .lp__pills a{font-size:12.5px; padding:5px 11px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink-2); text-decoration:none}
+  .lp__pills a:hover,.lp__pills a[aria-current]{border-color:var(--accent); color:var(--accent)}
+  .lp__pills a b{font-family:var(--mono); color:var(--ink-3); font-weight:600; margin-left:4px}
+  .lp__all{display:flex; justify-content:center; margin:18px 0 4px}
+  .lp__all a{display:inline-flex; align-items:center; gap:8px; padding:12px 24px; border-radius:999px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none}
+  .lp__cta{margin-top:26px; padding:20px 22px; border:1px solid var(--line); border-radius:var(--r-card); background:var(--surface-2)}
+  .lp__cta h2{margin:0 0 6px; font-size:16px; font-weight:800}
+  .lp__cta p{margin:0 0 12px; font-size:13.5px; color:var(--ink-2); line-height:1.8}
+  .gd-ctas{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+  .gd-ctas .btn-apply,.gd-ctas .btn-detail,.gd-ctas .line-btn{width:auto; margin:0}
+  .gd-body ul.gd-check{list-style:none; padding-left:.2em}
+  .rel{display:flex; flex-direction:column; gap:8px; margin:0; padding:0; list-style:none}
+  .rel li{border:1px solid var(--line); border-radius:10px; background:var(--surface); padding:12px 14px}
+  .rel a{font-weight:700; color:var(--ink); text-decoration:none; display:block; line-height:1.5}
+  .rel a:hover{color:var(--accent); text-decoration:underline}
+  .rel .co{font-size:12.5px; color:var(--accent); font-weight:700}
+  .rel .m{font-size:12.5px; color:var(--ink-3); margin-top:2px}
+  .rel .m b{font-family:var(--mono); color:var(--ink); font-weight:800}
+  .gd-search{display:flex;gap:8px;margin:0 0 22px}.gd-search input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--surface)}
+  .gd-search button{padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;cursor:pointer}
+  .gd-sec{margin:28px 0}.gd-sec>h2{font-size:18px;margin:0 0 10px}.gd-sub{margin:-4px 0 10px;color:var(--ink-3);font-size:13px}
+  .gd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0}
+  .gd-eye{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:14px;margin:0 0 22px;border:1px solid var(--line)}
+  .gd-thumb{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-14px -16px 10px;border-radius:var(--r-card,12px) var(--r-card,12px) 0 0;object-fit:cover}
+  .gd-card{display:block;overflow:hidden;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface);color:var(--ink);text-decoration:none}
+  .gd-card:hover{border-color:var(--accent)}.gd-card h3{font-size:15px;line-height:1.5;margin:4px 0 6px}.gd-card p{margin:0;font-size:13px;color:var(--ink-3);line-height:1.6}
+  .gd-hub{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none}
+  .gd-pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0}.gd-pager a,.gd-pager span{min-width:36px;padding:6px 10px;text-align:center;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink-2)}.gd-pager span{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .gd-art{max-width:760px}.gd-art h1{font-size:clamp(21px,3.4vw,28px);line-height:1.45;margin:6px 0 8px}
+  .gd-meta{font-size:12.5px;color:var(--ink-3);margin:0 0 18px}
+  .gd-toc{margin:0 0 24px;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2)}.gd-toc ol{margin:6px 0 0;padding-left:1.4em;font-size:14px;line-height:1.9}
+  .gd-body{font-size:16px;line-height:1.95;color:var(--ink)}.gd-body h2{font-size:21px;line-height:1.5;margin:40px 0 14px;padding:0 0 8px;border-bottom:2px solid var(--line)}
+  .gd-body h3{font-size:17.5px;margin:28px 0 10px}.gd-body h4{font-size:16px;margin:22px 0 8px}.gd-body p{margin:0 0 16px}
+  .gd-body ul,.gd-body ol{margin:0 0 18px;padding-left:1.4em}.gd-body li{margin:0 0 6px}
+  .gd-body .gd-tw{overflow-x:auto;margin:0 0 18px}.gd-body table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.7}
+  .gd-body th,.gd-body td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.gd-body th{background:var(--surface-2)}
+  .gd-body blockquote{margin:0 0 18px;padding:10px 16px;border-left:4px solid var(--line);color:var(--ink-2)}
+  .gd-box{margin:22px 0;padding:16px 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}.gd-box p:last-child,.gd-box ul:last-child{margin-bottom:0}
+  .gd-box__label{font-weight:800;font-size:14px;margin:0 0 6px}.gd-box--view{border-color:var(--accent);background:var(--surface)}.gd-box--view .gd-box__label{color:var(--accent)}
+  .gd-box--caution{border-color:#e0a100;background:#fffaf0}.gd-box--caution .gd-box__label{color:#9a6700}
+  .gd-sources{margin:30px 0 0;font-size:13.5px}.gd-sources h2{font-size:15px;margin:0 0 6px}.gd-sources p{color:var(--ink-3);font-size:12.5px}
+  .gd-data{margin:34px 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r-card,12px);background:var(--surface-2)}.gd-data h2{font-size:18px;margin:0 0 6px}
+  .gd-data__note{font-size:12.5px;color:var(--ink-3);margin:0 0 12px}.gd-data__more{font-size:14px;margin:10px 0}
+</style><article class="gd-art">
+    <a class="gd-hub" href="/guide/hub/es/">エントリーシート</a>
+    <h1>WebのESはコピペしていい？文字化け・改行・空白のずれを防ぐ貼り付け方</h1>
+    <p class="gd-meta">公開 2026-12-12　監修：株式会社エージェントベスト（有料職業紹介 13-ユ-316964）</p>
+    <img class="gd-eye" src="/assets/guide/es-web-paste.jpg" alt="" width="1200" height="630" fetchpriority="high">
+    <nav class="gd-toc" aria-label="目次"><strong>目次</strong><ol><li><a href="#s1">貼り付けで変わるもの、変わらないもの</a></li><li><a href="#s2">5つの手順：一度「ただの文字」にしてから貼る</a></li><li><a href="#s3">改行：反映される欄と、されない欄に備える</a></li><li><a href="#s4">空白：見えないのに、字数を使うもの</a></li><li><a href="#s5">文字化け：別の言葉で書けるものは、置きかえておく</a></li><li><a href="#s6">字数：同じ文章でも、数え方で変わる</a></li><li><a href="#s7">スマートフォンで貼るときの注意</a></li><li><a href="#s8">困ったときの早見表</a></li><li><a href="#s9">よくある質問</a></li></ol></nav>
+    <div class="gd-body">
+<p>自分で書いた原稿を、WebのESの入力欄に貼り付けるのは<strong>かまいません</strong>。手元で書いてから貼るほうが、時間切れや通信の途切れで文章を失う心配も小さくなります。気をつけるのは、貼る直前と、貼ったあとです。<strong>①文字の飾りを消してから貼る、②改行と空白を見る、③記号が化けていないか見る、④画面の字数を見る、⑤最後の一文が切れていないか見る</strong>、の5つを、設問ごとに確かめます。</p>
+<p>この記事で扱うのは、貼り付けで起きる機械的なずれです。前に書いた文章をほかの会社にも使うときの直し方は<a href="/guide/es-copy-paste/">ESの使い回しはしていい？</a>、テンプレートとの付き合い方は<a href="/guide/es-template/">ESのテンプレートは使っていい？</a>で説明しています。登録から送信までの流れは<a href="/guide/es-web-entry/">WebでのES入力の流れ</a>を見てください。</p>
+<h2 id="s1">貼り付けで変わるもの、変わらないもの</h2>
+<p>文書作成ソフトの原稿には、文字のほかに、飾りや配置の情報が入っています。Webの入力欄は文字だけを受け取る作りの場合があり、そこでずれが起きます。</p>
+<div class="gd-tw"><table><thead><tr><th>原稿にあるもの</th><th>貼ったあとに起きること（例）</th><th>原稿での直し方</th></tr></thead><tbody><tr><td>太字、下線、文字の色</td><td>消えて、普通の文字になる</td><td>飾りに頼らず、言葉の順番で目立たせる</td></tr><tr><td>自動で付いた番号や「・」</td><td>番号だけ消える、記号に変わる</td><td>「一つ目は」と文字で書く</td></tr><tr><td>表</td><td>枠が消え、言葉が続けて並ぶ</td><td>文に直す</td></tr><tr><td>段落の初めの自動の字下げ</td><td>消える、空白として残る</td><td>字下げの設定を使わない</td></tr><tr><td>行の途中で押した改行</td><td>意味のない所で行が変わる</td><td>文の途中の改行を消す</td></tr><tr><td>脚注、コメント、直した跡</td><td>本文に混ざる、消える</td><td>確定した文だけの原稿を作る</td></tr></tbody></table></div>
+<p>どうなるかは、画面の作りや使う機器で違います。1問目で試し、同じ画面の2問目からは、分かったことに合わせて貼りましょう。</p>
+<h2 id="s2">5つの手順：一度「ただの文字」にしてから貼る</h2>
+<ol><li><strong>提出用の写しを作る</strong>：原稿をそのまま直さず、会社名を付けた写しを用意する</li><li><strong>ただの文字にする</strong>：メモ帳のような、飾りの付かないアプリに一度貼る</li><li><strong>そこで直す</strong>：番号、表の名残、余分な空白、文の途中の改行を消す</li><li><strong>1問だけ貼る</strong>：入力欄に貼り、下の5か所を見る</li><li><strong>画面の文を原稿に戻す</strong>：画面で直した言葉は、手元の写しにも書く</li></ol>
+<p>2の代わりに、書式を付けずに貼る機能を使う方法もあります。呼び方は「書式なしで貼り付け」「テキストのみ貼り付け」など、アプリによって違います。</p>
+<blockquote><p><strong>例文（貼ったあとに見る5か所）</strong><br>最初：一文目が、設問の文や「400字」の覚え書きになっていない<br>途中：改行の位置が、話の切れ目になっている<br>記号：四角や「？」、見覚えのない文字がない<br>最後：「。」で終わっている<br>字数：画面の数字が、上限の中にある</p></blockquote>
+<p>一度に全部の設問を貼ると、どこでずれたのかが分かりにくくなります。<strong>貼る、見る、保存する</strong>を1問ずつくり返してください。入力が消えたときの対応は<a href="/guide/es-web-save/">WebのESが消えたら？</a>で説明しています。</p>
+<h2 id="s3">改行：反映される欄と、されない欄に備える</h2>
+<p>改行には、自分で押したものと、画面の幅で自動に折り返されたものがあります。気をつけるのは、自分で押した改行です。</p>
+<h3>文の途中に残った改行を消す</h3>
+<p>PDFやメールから自分の文章を写すと、見えていた行の終わりに改行が入ることがあります。入力欄の幅が変わると、次のように途切れて見えます。</p>
+<blockquote><p><strong>例文（直す前）</strong><br>発表の前に、聞く人が疑問に思いそう<br>なことを三つ書き出します。そのうち<br>一つを、最初の資料で答えます。</p></blockquote>
+<blockquote><p><strong>例文（直した後）</strong><br>発表の前に、聞く人が疑問に思いそうなことを三つ書き出します。そのうち一つを、最初の資料で答えます。</p></blockquote>
+<p>行の終わりが「。」でなければ、そこに改行が混ざっていないかを疑ってみましょう。</p>
+<h3>段落の改行は「なくても読める」文にする</h3>
+<p>提出した文章が、採用担当者の画面や印刷した紙で、どう表示されるかは分かりません。改行が消えてつながっても読めるよう、段落の初めに「そこで」「その結果」「仕事では」のような言葉を置きます。</p>
+<blockquote><p><strong>例文（改行が消えても流れが残る文）</strong><br>発表の練習で、途中から聞く人の目が資料を離れました。<strong>そこで</strong>、疑問に思われそうなことを先に一つ示す順番に変えました。<strong>その結果</strong>、終わったあとの質問が、内容を深めるものに変わりました。</p></blockquote>
+<p>太字は説明のために付けたもので、入力欄には普通の文字で入れます。段落の間に空の行を入れると、その分も字数に数えられる画面があります。改行は1回にとどめ、空の行は入れないでおくと安心です。</p>
+<h3>改行できない欄に当たったら</h3>
+<p>改行を押すと次の欄に移る、送信の確認が出る、という画面もあります。1行だけの小さな欄で試すときは、<strong>送信のボタンが近くにないか</strong>を見てから押してください。改行できない欄では、「一つ目は」「二つ目は」で区切れば、長い文でも追いやすくなります。</p>
+<h2 id="s4">空白：見えないのに、字数を使うもの</h2>
+<p>空白には、全角、半角、タブなどの種類があります。見た目が似ているので、貼ったあとは見落としやすい所です。</p>
+<div class="gd-tw"><table><thead><tr><th>残りやすい場所</th><th>見つけ方</th><th>直し方</th></tr></thead><tbody><tr><td>文の最後</td><td>入力欄の最後に印（カーソル）を合わせ、「。」の後ろに動くか見る</td><td>「。」の直後まで消す</td></tr><tr><td>段落の初め</td><td>一文字だけ右にずれている</td><td>指定がなければ、字下げなしでそろえる</td></tr><tr><td>英語や数字の前後</td><td>「3 回」「Web 会議」のように間があく</td><td>どちらかに統一する</td></tr><tr><td>文章の一番上</td><td>字数の数字が、見た目より多い</td><td>一文目の前の空白と改行を消す</td></tr></tbody></table></div>
+<p>氏名の欄では、姓と名の間に空白が要るかどうかが、注意書きで決められている場合があります。文章とは別に、欄ごとの説明を読みましょう。</p>
+<h2 id="s5">文字化け：別の言葉で書けるものは、置きかえておく</h2>
+<p>画面によっては、受け付けない文字があります。たとえば、国の意見募集のサイト「e-Govパブリック・コメント」は、使えない文字の例として、丸で囲んだ数字、ローマ数字、㎏などの単位の記号、㈱のような囲み文字、半角カタカナなどを挙げています（2026年12月に確認）。これはそのサイトの決まりで、企業のESにそのまま当てはまるものではありません。ただ、どの文字を避けておくと安心かを考える参考になります。</p>
+<div class="gd-tw"><table><thead><tr><th>使わずに済ませたい文字</th><th>置きかえの例</th></tr></thead><tbody><tr><td>①②③</td><td>一つ目は、二つ目は</td></tr><tr><td>Ⅰ Ⅱ Ⅲ（1文字のローマ数字）</td><td>1、2、3</td></tr><tr><td>㈱ ㈲ ㈹</td><td>株式会社、有限会社、代表</td></tr><tr><td>㎏ ㎝ ㎡</td><td>kg、cm、平方メートル</td></tr><tr><td>№ ℡</td><td>番号、電話</td></tr><tr><td>半角カタカナ</td><td>全角カタカナ</td></tr><tr><td>絵文字、飾りの矢印</td><td>言葉で書く</td></tr></tbody></table></div>
+<p>自分で①を打ったつもりがなくても、原稿の自動の番号が変わって入ることがあります。<strong>「丸い物、一文字に詰まった物、飾りの物」を探す</strong>と、一覧を覚えなくても気づけます。</p>
+<h3>氏名や地名の漢字が入らないとき</h3>
+<p>氏名は、読みやすいからといって自己判断で別の字に変えず、画面の案内を先に見ます。案内がなければ、窓口に聞きます。</p>
+<blockquote><p><strong>例文（漢字が入力できないときの問い合わせ）</strong><br>件名：応募画面の氏名の入力について（〇〇大学・氏名）<br><br>採用ご担当者様<br>〇〇大学の〇〇と申します。応募画面の氏名の欄で、漢字の一文字が「使用できない文字です」と表示され、先に進めません。別の字体か、かなで入力して進めてもよろしいでしょうか。正しい表記は、本メールの署名のとおりです。</p></blockquote>
+<p>メールでも、その漢字が相手に正しく見えるとは限りません。「『たかし』の字は、〇〇の〇〇です」と、言葉での説明を一つ添えると伝わりやすくなります。</p>
+<h2 id="s6">字数：同じ文章でも、数え方で変わる</h2>
+<p>次の文章で、数え方の違いを見てみます。「□」は全角の空白、「↓」は改行です。</p>
+<blockquote><p><strong>例文（数え比べの文章）</strong><br>□発表の前に、聞く人の疑問を三つ書き出します。↓<br>↓<br>□そのうち一つを、最初の資料で答えます。</p></blockquote>
+<div class="gd-tw"><table><thead><tr><th>数え方</th><th>字数</th></tr></thead><tbody><tr><td>文字と句読点だけを数える</td><td>41字</td></tr><tr><td>空白2つも数える</td><td>43字</td></tr><tr><td>空白と、改行2つも1字ずつ数える</td><td>45字</td></tr><tr><td>改行を1つにつき2字と数える</td><td>47字</td></tr></tbody></table></div>
+<p>2文の短い文章でも、最大で6字の差が出ます。段落が増えれば、差も広がります。どの数え方かは画面によって違う場合があるので、<strong>手元の数字ではなく、提出する画面の数字に合わせます</strong>。</p>
+<h3>数え方を、入力欄で確かめる</h3>
+<p>字数が表示される画面なら、次のように試せます。</p>
+<ol><li>「あいう」と入れ、3と出るかを見る</li><li>最後に改行を1つ足し、数字が変わるかを見る</li><li>空白を1つ足し、数字が変わるかを見る</li><li>試した文字を全部消してから、本文を貼る</li></ol>
+<p>表示がなければ、上限より少し短めにしておくと、後ろが切れる心配を減らせます。上限が400字なら390字ほど、というのは目安の一つで、決まりではありません。どこまで書くかの考え方は<a href="/guide/es-char-limit-fill/">ESの字数は何割埋めるべき？</a>で扱っています。</p>
+<h3>上限を超えたときの動きは、画面で違う</h3>
+<p>超えた分が赤く出る、送信のときに知らせが出る、超えた所から後ろが入らない、といった動きの例があります。最後の動きは知らせが出ないこともあるので、上限に近い答えほど、最後の一文を声に出して読みます。「〜を生かしたいで」のように切れていたら、途中の文を削ってから、全文を貼り直してください。</p>
+<aside class="gd-box gd-box--view"><p class="gd-box__label">エージェントベストの見解</p><p>貼り付けの確認をするときは、求人票も並べて開き、職種名、事業の名前、勤務地の言葉が求人票と同じ表記かを見ることをおすすめします。「カスタマーサポート」と「お客様相談」のように、自分の言葉で書きかえた名前が残っていると、どの仕事を志望しているのかが伝わりにくくなることがあります。</p></aside>
+<h2 id="s7">スマートフォンで貼るときの注意</h2>
+<p>画面が小さいと、写す範囲の始めと終わりを取りこぼすことがあります。</p>
+<ul><li>長押しで範囲を選んだら、<strong>最初の一字と最後の「。」が入っているか</strong>を見る</li><li>貼ったあと、欄の中を一番下まで動かして読む</li><li>入力の変換が働いて、記号や英字が変わっていないかを見る</li><li>メモのアプリに戻る前に、入力欄の文章を一時保存する</li></ul>
+<p>写した文章は、次に別のものを写すと入れかわります。会社名の違う2つの原稿を続けて写すときは、貼った直後に会社名を声に出して確かめましょう。大学など共用のパソコンでは、写した文章や開いたファイルが残らないよう、使い終わったら原稿を消してログアウトします。</p>
+<h2 id="s8">困ったときの早見表</h2>
+<div class="gd-tw"><table><thead><tr><th>起きたこと</th><th>先に試すこと</th></tr></thead><tbody><tr><td>貼っても何も入らない</td><td>写し直す。ほかの場所に貼れるかを見る。貼れない画面なら手で入力する</td></tr><tr><td>文字が四角や「？」になった</td><td>その文字だけを、別の言葉に直す</td></tr><tr><td>行が細かく途切れる</td><td>文の途中の改行を消し、貼り直す</td></tr><tr><td>字数が手元より多い</td><td>一番上と最後の空白、空の行を消す</td></tr><tr><td>最後が切れている</td><td>途中の文を削り、全文を貼り直す</td></tr><tr><td>保存のときだけエラーが出る</td><td>記号を減らして試す。直らなければ、出た言葉を写して窓口へ</td></tr></tbody></table></div>
+<p>貼り付けを受け付けない作りの画面もあります。その場合は、原稿を横に置いて手で入れます。打ち間違いが出やすいので、設問ごとに原稿と一文ずつ見比べてください。</p>
+<h3>送信の前の確認</h3>
+<ul class="gd-check"><li>☐ 飾りのない文字にしてから貼った</li><li>☐ 文の途中に、意味のない改行がない</li><li>☐ 丸い数字や、一文字に詰まった記号がない</li><li>☐ 最初の一文と、最後の「。」がそろっている</li><li>☐ 画面の字数が、上限の中にある</li><li>☐ 設問と答えの組み合わせが、入れかわっていない</li><li>☐ 画面で直した所を、手元の写しにも書いた</li></ul>
+<p>誤字や設問の読み違いまで含めた見直しは、<a href="/guide/es-check-list/">ES提出前のチェックリスト</a>を使ってください。</p>
+<aside class="gd-box gd-box--view"><p class="gd-box__label">エージェントベストの見解</p><p>貼り付けの作業は、文章を考える日と分けておくことをおすすめします。同じ日に続けると、画面の字数に合わせて急いで文を削り、志望する理由の部分まで消してしまうことがあるためです。削るときに残す一文を先に決めておくと、応募先の仕事内容とのつながりが保てます。入力画面の決まりは会社ごとに違うので、募集要項と画面の注意書きを必ずご確認ください。</p></aside>
+<h2 id="s9">よくある質問</h2>
+<h3>貼り付けたことは、会社に分かりますか。</h3>
+<p>画面の作りは会社によって違い、外からは分かりません。自分で書いた文章を、手元の原稿から貼ることを気にする必要はありません。画面の注意書きに「直接入力してください」などの指定があるなら、それに従います。心配するよりも、設問とずれた文や、ほかの会社の名前が残っていないかを見直すことに時間を使いましょう。</p>
+<h3>段落の初めは、一文字あけたほうがよいですか。</h3>
+<p>指定がなければ、どちらでもかまいません。あけた空白が字数に入る画面もあるので、Webの入力欄では、あけずに書くと数えやすくなります。大切なのは、設問ごとにそろえることです。1問目だけ字下げがあり、2問目にはない、という形になっていないかを見てください。</p>
+<h3>提出したあとで、改行の乱れに気づきました。</h3>
+<p>文の意味が通じるなら、そのままでも内容は読めます。修正できる画面なら、締切までに直しましょう。直せない場合は、後ろの文が切れている、別の設問の答えを貼っているなど、内容に関わるときに、窓口へ差し替えができるかを相談します。見た目の小さなずれは、次の会社の提出前の確認に一行足して、くり返さないようにすれば足ります。</p>
+    </div>
+    <section class="gd-sources"><h2>参考にした公的情報・資料</h2><ul><li><a href="https://public-comment.e-gov.go.jp/contents/help/notes/letters.html" target="_blank" rel="noopener nofollow">入力可能な文字について（e-Govパブリック・コメント、デジタル庁）</a></li></ul><p>記事の内容は公開日時点の情報にもとづきます。制度や日程は変わることがあるため、各機関・各企業の最新情報をご確認ください。</p></section>
+  </article>
+  <section class="gd-data" aria-label="募集中の求人">
+      <h2>募集中の新卒・インターン求人</h2>
+      <p class="gd-data__note">2026-12-18時点でエージェントベストジョブ学生に掲載中の求人です（毎朝更新）。</p>
+      <ul class="lp__stats"><li>新卒<b>193</b>件</li><li>インターン<b>58</b>件</li><li><b>126</b>社が募集中</li></ul>
+      <ul class="rel"><li><span class="co">株式会社プラセム</span><a href="/job/rechx1ZREfjHoyCTn/">【28卒｜総合職】広告運用（マーケター）</a><div class="m"><b>応相談</b> ・ 新卒</div></li><li><span class="co">トグルホールディングス株式会社</span><a href="/job/recH4GAuaYjGKOOZ5/">【27卒】エンジニア職＿博士課程修了見込み対象</a><div class="m"><b>480万円〜</b> ・ 新卒</div></li><li><span class="co">株式会社セキュア</span><a href="/job/recCQTS3Ez2zq5tGY/">28a.新卒_2028卒（東京営業職）</a><div class="m"><b>応相談</b> ・ 新卒</div></li><li><span class="co">株式会社Greenspoon</span><a href="/job/recFbcRu2ulCkP1Lb/">インターン（マーケティング / 広告運用）</a><div class="m"><b>応相談</b> ・ インターン</div></li></ul>
+      <div class="lp__all"><a href="/">新卒・インターンの求人をすべて見る →</a></div>
+    </section>
+  <div class="lp__cta"><h2>就活の進め方や企業選びを、面談で一緒に考えませんか</h2><p>エントリーする企業の選び方や、いま募集中の新卒・インターン求人について、オンラインまたはお電話でご相談いただけます。サイトに載せていない求人も含めて、ご希望を伺ってお探しします。ご利用は無料です（手数料は採用企業負担）。</p>
+      <div class="gd-ctas"><a class="btn-apply" href="/apply.html" data-apply="guide">就活サポートに申し込む（無料）</a><a class="btn-detail" href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener">まず話だけ聞いてみる</a><a class="line-btn" href="https://line.me/R/ti/p/@697nxhbt?oat_content=url&amp;ts=08302134" target="_blank" rel="noopener noreferrer" data-line-cta="guide"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>LINEで相談する</span></a></div></div>
+  <section class="gd-sec"><h2>あわせて読みたい</h2><div class="gd-grid"><a class="gd-card" href="/guide/es-web-entry/"><img class="gd-thumb" src="/assets/guide/es-web-entry.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">エントリーシート</span><h3>WebでのES入力の流れ｜書き始めから送信後の控えまで、提出前に確認すること</h3><p>WebのESは、入力画面を最後まで見て設問を写し、手元で書いてから貼り付け、確認画面で見直して送信し、控えを残す順に進めます。字数の数え方の違い、改行や特殊な文字、時間切れへの備え、提出できたかの確かめ方も説明します。</p></a><a class="gd-card" href="/guide/es-web-save/"><img class="gd-thumb" src="/assets/guide/es-web-save.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">エントリーシート</span><h3>WebのESが消えたら？最初の5分でする復旧の順番と途中保存・入力の対策</h3><p>WebのESが消えたら、画面を閉じず、上書き保存もせず、一時保存・手元の原稿・写した跡の順に探します。戻らないときの書き直し方、締切が近いときの優先順位、会社への連絡の例文、次から消さないための保存の試し方を説明します。</p></a><a class="gd-card" href="/guide/es-draft-save/"><img class="gd-thumb" src="/assets/guide/es-draft-save.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">エントリーシート</span><h3>ESの下書きはどこで管理する？保存場所の選び方とファイル名・更新のコツ</h3><p>ESの下書きは、文書作成ソフトのファイルやクラウドの保存先など一か所にまとめ、「共通の原稿」と「会社ごとの提出版」を分けて保存すると管理しやすくなります。保存場所の選び方、フォルダとファイル名の付け方、更新と見直しの手順を整理します。</p></a><a class="gd-card" href="/guide/es-copy-paste/"><img class="gd-thumb" src="/assets/guide/es-copy-paste.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">エントリーシート</span><h3>ESの使い回しはしていい？やり方と直すべき箇所｜マスター原稿の作り方</h3><p>ESの使い回しは、エピソードや強みなどの「材料」ならしてかまいません。ただし完成した文章をそのまま貼るのは避け、設問の言葉・字数・企業ごとの部分・結びは毎回直します。マスター原稿の作り方と、直す箇所の見分け方を例文で整理します。</p></a><a class="gd-card" href="/guide/es-check-list/"><img class="gd-thumb" src="/assets/guide/es-check-list.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">エントリーシート</span><h3>ES提出前のチェックリスト｜誤字・字数・設問を見落とさない確かめ方</h3><p>ESは提出前に、①設問に答えているか、②字数と形式、③誤字と表記、④事実と会社名、⑤提出の手続きの順で確かめます。1回の読み直しで見る物を1つに絞ると、見落としが減ります。読み方の工夫、5つの欄のチェックリスト、直し方の例を紹介します。</p></a><a class="gd-card" href="/guide/es-all-fail-review/"><img class="gd-thumb" src="/assets/guide/es-all-fail-review.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="gd-hub">エントリーシート</span><h3>ESを何社出しても通らないときの見直し手順｜共通の土台から確かめる7つの手順</h3><p>ESを何社出しても通らないときは、1社ずつ直す前に、全社に共通して使った部品、書いてから出すまでの流れ、応募先の組み方を順に確かめます。結果の記録の付け方、部品表、人に読んでもらう頼み方、次の数社での試し方まで7つの手順で説明します。</p></a></div></section>
+  <p class="gd-data__more"><a href="/guide/hub/es/">エントリーシートの記事をもっと見る →</a>　<a href="/guide/">就活ガイドのトップへ →</a></p>
+  <nav class="lp__nav" aria-label="就活の始め方・スケジュール"><p>就活の始め方・スケジュール</p><div class="lp__pills"><a href="/guide/hub/start/">就活の始め方・全体像<b>35</b></a><a href="/guide/hub/schedule/">時期別のやること<b>44</b></a><a href="/guide/hub/worry/">就活の悩み・不安<b>81</b></a><a href="/guide/hub/balance/">学業・お金・生活との両立<b>30</b></a></div></nav><nav class="lp__nav" aria-label="自己分析・企業選び"><p>自己分析・企業選び</p><div class="lp__pills"><a href="/guide/hub/self/">自己分析<b>61</b></a><a href="/guide/hub/axis/">就活の軸・企業選び<b>44</b></a><a href="/guide/hub/industry-basics/">業界研究の進め方<b>31</b></a><a href="/guide/hub/company/">企業研究<b>51</b></a><a href="/guide/hub/jobtype-basics/">職種研究の進め方<b>26</b></a></div></nav><nav class="lp__nav" aria-label="インターン・説明会・OB訪問"><p>インターン・説明会・OB訪問</p><div class="lp__pills"><a href="/guide/hub/intern/">インターンシップ<b>82</b></a><a href="/guide/hub/event/">説明会・就活イベント<b>31</b></a><a href="/guide/hub/obog/">OB・OG訪問<b>40</b></a></div></nav><nav class="lp__nav" aria-label="ES・書類"><p>ES・書類</p><div class="lp__pills"><a href="/guide/hub/es/" aria-current="true">エントリーシート<b>83</b></a><a href="/guide/hub/gakuchika/">ガクチカ<b>71</b></a><a href="/guide/hub/pr/">自己PR<b>72</b></a><a href="/guide/hub/motive/">志望動機<b>47</b></a><a href="/guide/hub/resume/">履歴書・証明写真・書類<b>32</b></a></div></nav><nav class="lp__nav" aria-label="Webテスト・GD・面接"><p>Webテスト・GD・面接</p><div class="lp__pills"><a href="/guide/hub/test/">Webテスト・適性検査<b>63</b></a><a href="/guide/hub/gd/">グループディスカッション<b>40</b></a><a href="/guide/hub/interview/">面接の基本<b>61</b></a><a href="/guide/hub/iq/">面接の質問と答え方<b>152</b></a><a href="/guide/hub/online/">オンライン面接・録画面接<b>25</b></a></div></nav><nav class="lp__nav" aria-label="就活マナー"><p>就活マナー</p><div class="lp__pills"><a href="/guide/hub/mail/">メール・連絡のマナー<b>49</b></a><a href="/guide/hub/phone/">電話のマナー<b>20</b></a><a href="/guide/hub/dress/">服装・身だしなみ<b>30</b></a><a href="/guide/hub/manner/">訪問・会話のマナー<b>31</b></a></div></nav><nav class="lp__nav" aria-label="内定・入社まで"><p>内定・入社まで</p><div class="lp__pills"><a href="/guide/hub/naitei/">内定・承諾・辞退<b>68</b></a><a href="/guide/hub/offerdoc/">求人票・労働条件の読み方<b>53</b></a><a href="/guide/hub/nyusha/">内定後〜入社準備<b>50</b></a></div></nav><nav class="lp__nav" aria-label="業界別の就活"><p>業界別の就活</p><div class="lp__pills"><a href="/guide/hub/ind-it-web/">IT・Web業界<b>12</b></a><a href="/guide/hub/ind-sier/">SIer・ITサービス業界<b>12</b></a><a href="/guide/hub/ind-consulting/">コンサル業界<b>12</b></a><a href="/guide/hub/ind-hr/">人材業界<b>12</b></a><a href="/guide/hub/ind-advertising/">広告業界<b>12</b></a><a href="/guide/hub/ind-media/">マスコミ・出版業界<b>12</b></a><a href="/guide/hub/ind-entertainment/">エンタメ・ゲーム業界<b>12</b></a><a href="/guide/hub/ind-trading/">商社業界<b>12</b></a><a href="/guide/hub/ind-bank/">銀行業界<b>12</b></a><a href="/guide/hub/ind-securities/">証券業界<b>12</b></a><a href="/guide/hub/ind-insurance/">保険業界<b>12</b></a><a href="/guide/hub/ind-nonbank/">カード・リース業界<b>12</b></a><a href="/guide/hub/ind-realestate/">不動産業界<b>12</b></a><a href="/guide/hub/ind-construction/">建設業界<b>12</b></a><a href="/guide/hub/ind-housing/">住宅業界<b>12</b></a><a href="/guide/hub/ind-auto/">自動車業界<b>12</b></a><a href="/guide/hub/ind-electronics/">電機・電子部品業界<b>12</b></a><a href="/guide/hub/ind-machinery/">機械業界<b>12</b></a><a href="/guide/hub/ind-chemical/">化学・素材業界<b>12</b></a><a href="/guide/hub/ind-food/">食品・飲料業界<b>12</b></a><a href="/guide/hub/ind-consumer/">日用品・化粧品業界<b>12</b></a><a href="/guide/hub/ind-pharma/">医薬品・医療機器業界<b>12</b></a><a href="/guide/hub/ind-healthcare/">医療・福祉業界<b>12</b></a><a href="/guide/hub/ind-energy/">エネルギー業界<b>12</b></a><a href="/guide/hub/ind-transport/">運輸・物流業界<b>12</b></a><a href="/guide/hub/ind-telecom/">通信業界<b>12</b></a><a href="/guide/hub/ind-retail/">小売業界<b>12</b></a><a href="/guide/hub/ind-apparel/">アパレル業界<b>12</b></a><a href="/guide/hub/ind-food-service/">外食業界<b>12</b></a><a href="/guide/hub/ind-hotel-travel/">ホテル・旅行業界<b>12</b></a><a href="/guide/hub/ind-education/">教育業界<b>12</b></a></div></nav><nav class="lp__nav" aria-label="職種別の就活"><p>職種別の就活</p><div class="lp__pills"><a href="/guide/hub/job-sales/">営業職<b>10</b></a><a href="/guide/hub/job-engineer/">ITエンジニア<b>10</b></a><a href="/guide/hub/job-data/">データサイエンティスト<b>10</b></a><a href="/guide/hub/job-marketing/">マーケティング職<b>10</b></a><a href="/guide/hub/job-planning/">企画職・事業開発<b>10</b></a><a href="/guide/hub/job-hr/">人事職<b>10</b></a><a href="/guide/hub/job-accounting/">経理・財務職<b>10</b></a><a href="/guide/hub/job-general/">総合職<b>10</b></a><a href="/guide/hub/job-consultant/">コンサルタント職<b>10</b></a><a href="/guide/hub/job-cs/">カスタマーサクセス<b>10</b></a><a href="/guide/hub/job-career-advisor/">キャリアアドバイザー<b>10</b></a><a href="/guide/hub/job-designer/">デザイナー職<b>10</b></a><a href="/guide/hub/job-editor/">編集・ライター職<b>10</b></a><a href="/guide/hub/job-rnd/">研究・開発職<b>10</b></a><a href="/guide/hub/job-mfg-engineer/">設計・生産技術職<b>10</b></a><a href="/guide/hub/job-sekou/">施工管理職<b>10</b></a><a href="/guide/hub/job-clerk/">一般職・事務職<b>10</b></a><a href="/guide/hub/job-pdm/">プロダクトマネージャー<b>10</b></a><a href="/guide/hub/job-legal/">法務職<b>10</b></a><a href="/guide/hub/job-creator/">映像・クリエイター職<b>10</b></a></div></nav><nav class="lp__nav" aria-label="学部・状況別の就活"><p>学部・状況別の就活</p><div class="lp__pills"><a href="/guide/hub/faculty/">学部・専攻別<b>90</b></a><a href="/guide/hub/grad-school/">大学院生の就活<b>25</b></a><a href="/guide/hub/situation/">状況別の就活<b>39</b></a></div></nav></main>
+</div>
+
+<footer class="site-foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <img class="foot__logo foot__logo--light" src="/assets/logo.png" alt="株式会社エージェントベスト" width="508" height="120">
+      <img class="foot__logo foot__logo--dark" src="/assets/logo-white.png" alt="" aria-hidden="true" width="508" height="120">
+      <strong>エージェントベストジョブ学生</strong>
+      <span>人材紹介サービス「エージェントベスト」が運営しています。ご利用はすべて無料です（紹介手数料は採用企業からいただきます）。</span>
+    </div>
+    <dl class="foot__meta">
+      <dt>運営会社</dt><dd>株式会社エージェントベスト</dd>
+      <dt>所在地</dt><dd>東京都港区六本木4-8-7 嶋田ビル5階</dd>
+      <dt>許可番号</dt><dd>有料職業紹介事業 13-ユ-316964</dd>
+    </dl>
+    <nav class="foot__links">
+      <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社サイト</a>
+      <a href="/guide/">就活ガイド</a>
+      <a href="/terms.html">利用規約</a>
+      <a href="/privacy.html">プライバシーポリシー（人材紹介）</a>
+      <a href="/privacy-ad.html">プライバシーポリシー（求人広告）</a>
+      <a href="https://www.agent-best.net/contact" target="_blank" rel="noopener">お問い合わせ</a>
+    </nav>
+    <nav class="foot__links foot__links--sub">
+      <span>専門ページ</span>
+      <a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PMのキャリア支援</a>
+      <a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへ</a>
+      <a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生向けキャリア支援</a>
+      <a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途（転職）の求人を探す（ハイクラス含む）</a>
+      <a href="https://skill.agent-best.net/" target="_blank" rel="noopener">中途（転職）・手に職をつける求人を探す</a>
+    </nav>
+    <p class="foot__copy">&copy; 株式会社エージェントベスト</p>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://saiyo-media.agent-best.net/" target="_blank" rel="noopener">求人広告代理店（求人媒体の比較・申込）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+</footer>
+
+<!-- スマホでは画面下部に応募ボタンを固定する（body.detail-open で表示される） -->
+<script>
+  /* 検索画面と同じイベント名で GA4 に送る（応募ファネル apply_click → apply_form_open が静的ページからも繋がるように） */
+  document.addEventListener('click', function(e){
+    if(typeof window.gtag !== 'function') return;
+    var a = e.target && e.target.closest && e.target.closest('a[data-apply]');
+    if(a) window.gtag('event','apply_click',{job_id:a.getAttribute('data-apply'), page_path:location.pathname, source:'static'});
+    var l = e.target && e.target.closest && e.target.closest('[data-line-cta]');
+    if(l) window.gtag('event','line_add_friend',{placement:l.getAttribute('data-line-cta'), page_path:location.pathname});
+  }, true);
+</script>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="shinsotsu" data-mode="student" data-label="shinsotsu（新卒・インターンの求人）"></script><!-- ab-chat:end -->
+</body>
+</html>
