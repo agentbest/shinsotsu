@@ -30,6 +30,15 @@ function gradLabel(j, name){
   return m.join('・');
 }
 
+/* 特集に載せる卒業年の判定（feature.json の onlyGrad）。Airtable の「対象卒業年」が正、空なら求人名の「28卒」「2028年卒」「2028年度」を拾う。どれも無い求人は載せない */
+function gradsOf(j, name){
+  const g = (j.gradYear || []).filter(Boolean);
+  if(g.length) return g;
+  const t = String(name) + ' ' + String(j.title || '');
+  const m = (t.match(/(?:20)?2[0-9](?=卒|年卒|年度)/g) || []).map(y => y.slice(-2) + '卒');
+  return [...new Set(m)];
+}
+
 function build(root, jobs, h){
   const src = path.join(root, 'pickup-src'), out = path.join(root, 'pickup');
   const cfgPath = path.join(src, 'feature.json');
@@ -45,6 +54,7 @@ function build(root, jobs, h){
     const ex = c.exclude ? new RegExp(c.exclude) : null;
     const list = jobs.filter(j => c.names.includes(j.company)).filter(j => {
       const t = jobName(j) + ' ' + (j.title || '');
+      if(f.onlyGrad && !gradsOf(j, jobName(j)).includes(f.onlyGrad)) return false;
       return !(gex && gex.test(t)) && !(ex && ex.test(t));
     }).sort((a, b) => (a.kubun === 'インターン') - (b.kubun === 'インターン') || String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
     return { ...c, jobs: list };
