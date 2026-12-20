@@ -333,3 +333,16 @@ _guide/plan-src/<hub>.tsv（テーマ別ハブの企画）＋ tools/make-guide-p
 - **アイキャッチ**（11/29 v5：右に写真・左に白いカード。写真は `_guide/photos/g{グループ}-{1..3}.jpg`＝Pexels 30枚、出どころは `_guide/photos/CREDITS.md`。写っている人物を当社のアドバイザー・利用者として書かない。写真が無いグループは写真なしの型）：`python tools/make-guide-images.py`（`--drafts` で下書きも・`--all` で全部作り直し）→ `assets/guide/<slug>.jpg`（1200×630・約50KB）。タイトル・ハブが変わった記事だけ作り直す（`assets/guide/_index.json`）。guide.js は画像があれば記事の見出し下・一覧カード・og:image・構造化データに使う。⚠ 毎朝の Actions には日本語フォントが無いので作らない＝**記事を公開するときに手元で回して画像も commit する**。色はグループ（taxonomy の順）ごと。
 - 公開の手順：`node tools/check-guide.js --drafts` で警告0 → drafts を articles へ移す → `python tools/make-guide-images.py` → `node rebuild.js` → 数本を目で見る → commit & push（公開はハチワレさんの合図で一括）。
 - 次に書く記事は `node tools/next-batch.js`。`robots.txt` は `/_guide/` を拒否。
+
+## おすすめ企業特集（/pickup/）— 2026-12-20
+ハチワレさん「おすすめ企業特集を各サイトで用意・各ドメインに合う求人を」「新卒はヤマシタとかLTS」「プレックスも」。jobs.agent-best.net のテーマ別特集（jobsite の `pickup-pages.js` の featurePage）と同じ形・同じ見た目（`pickup-src/_style.html` は jobsite の写し）。
+```
+pickup-src/feature.json（載せる会社・names＝jobs.json の企業名・理由・FAQ）＋ _style.html ＋ _why.html（学生向けの「相談する理由」）
+  → rebuild.js → static-pages.js → pickup-pages.js の build() → pickup/index.html ＋ sitemap.xml
+```
+- 載せるのは**当社と直接取引している会社だけ**（feature.json の companies）。ここに無い会社を足さない。
+- 求人はこのサイトに掲載中の新卒・インターンだけ。毎朝の自動更新で作り直し、掲載が終わった求人は外れる。**掲載中の求人が0件の会社はカードごと外れる**（2026-12-20時点で野原グループ・LTSが該当。求人が入れば自動で載る）。**2社未満なら pickup/ ごと消える**（ヘッダーの「おすすめ企業特集」リンクは残るので、そのときは404になる）。
+- feature.json の `exclude`（26卒|サマー）で、募集が終わった卒業年と時期を過ぎた夏インターンを特集から外す。会社ごとの `exclude` もある（野原の採用担当リーダー候補＝経験者向けを外している）。
+- 求人の行には年収を出さず、区分と卒業年だけ出す（学生向けのため）。文章は公開情報だけ・数字やNo.1・応募ページへのリンク・媒体名は書かない（jobsite の pickup と同じ決まり）。出典URLは手元の `C:\Users\user\focus-lp\shinsotsu-pickup-sources.md`（Publicリポジトリに入れない）。
+- 画像は jobsite と同じAI生成の特集用ビジュアル（`assets/pickup-visuals/` に architecture・executive だけ写した）。
+- ヘッダーの「おすすめ企業特集」は template.html・job-template.html（ガイドにも効く）・apply-template.html の3か所。

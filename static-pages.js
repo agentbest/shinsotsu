@@ -360,7 +360,10 @@ function build(root, jobs){
   const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   /* 就活ガイド（guide/・記事）。記事が0本なら何も作らない。中身は guide.js の先頭 */
   const gd = require('./guide').build(root, jobs, { esc, fmtSalary, jobPath, jobName, C, SITE });
+  /* おすすめ企業特集（pickup/・2026-12-20）。掲載中の求人だけ載せ、2社未満なら作らない。中身は pickup-pages.js の先頭 */
+  const pk = require('./pickup-pages').build(root, jobs, { esc, jobName, jobPath, C, SITE });
   const urls = [{ loc: `${SITE}/`, lastmod: today, pri: '1.0' }]
+    .concat(pk.urls)
     .concat(gd.urls)
     .concat(jobs.map(j => ({ loc: SITE + jobPath(j), lastmod: String(j.createdAt || today).slice(0, 10), pri: '0.6' })));
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
