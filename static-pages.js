@@ -14,6 +14,12 @@ const SITE = 'https://shinsotsu.agent-best.net';
 const RELATED_MAX = 6;      /* 「ほかの求人」の件数 */
 
 /* template.html の定数を読む（応募先・Calendly・LINE を2か所に持たないため。jobsite と同じ作り） */
+/* 求人票の細かい項目の組み立て（detailParts）は template.html の DETAIL_ROWS の範囲をそのまま使う（2026-12-26） */
+function readDetailParts(tpl){
+  const m = tpl.match(/\/\* DETAIL_ROWS:start[\s\S]*?DETAIL_ROWS:end \*\//);
+  if(!m) throw new Error('template.html に DETAIL_ROWS の範囲が見つかりません');
+  return new Function(m[0] + '\nreturn detailParts;')();
+}
 function readConst(tpl, name){
   const m = tpl.match(new RegExp(`const ${name}\\s*=\\s*("([^"\\\\]|\\\\.)*"|'([^'\\\\]|\\\\.)*')`));
   if(!m) throw new Error(`template.html に const ${name} が見つかりません`);
@@ -190,7 +196,10 @@ function jobPage(C, tpl, j, related){
   const coMeta = [hqRow,metaRow('従業員数', j.employees), metaRow('上場区分', j.listedStatus), siteRow].join('');
   const coBody = j.companyInfo ? `<div class="rich">${rich(j.companyInfo)}</div>` : '';
   const coSec = (coBody || coMeta) ? `<div class="pd-sec"><h3>企業情報</h3>${coBody}${coMeta ? `<dl class="pd-meta">${coMeta}</dl>` : ''}</div>` : '';
-  const reqMeta = [metaRow('対象卒業年', grads), metaRow('給与（原文）', j.salaryRaw), workRow, metaRow('勤務地', j.location),metaRow('勤務時間', j.workHours), metaRow('休日・休暇', j.holidays), metaRow('福利厚生', j.benefits)].join('');
+  const dv = C.detailParts(j);
+  const rows = list => list.map(([k, v]) => metaRow(k, v)).join('');
+  const quick = dv.quick.length ? `<dl class="pd-quick">${dv.quick.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : '';
+  const reqMeta = [metaRow('対象卒業年', grads), metaRow('給与（原文）', j.salaryRaw), workRow, metaRow('勤務地', dv.location), rows(dv.place),metaRow('勤務時間', dv.workHours), metaRow('休日・休暇', dv.holidays), metaRow('福利厚生', dv.benefits), rows(dv.terms)].join('');
 
   const consult = (() => {
     const p = new URLSearchParams(); p.set('a1', `求人サイトを見て相談したいこと：${co}${co && name ? ' / ' : ''}${name}`);
@@ -243,11 +252,12 @@ function jobPage(C, tpl, j, related){
       <div class="pd-tags">${tags.join('')}</div>
     </div>
     ${coSec}
-    ${sec('仕事内容', j.jobContent)}
+    ${sec('仕事内容', dv.jobContent)}
+    ${dv.secs.map(([k, v]) => sec(k, v)).join('')}
     ${sec('必須条件', j.must)}
     ${sec('歓迎条件', j.welcome)}
     ${sec('求める人物像', j.idealPerson)}
-    ${reqMeta ? `<div class="pd-sec"><h3>募集要項</h3><dl class="pd-meta">${reqMeta}</dl></div>` : ''}
+    ${reqMeta || quick ? `<div class="pd-sec"><h3>募集要項</h3>${quick}<dl class="pd-meta">${reqMeta}</dl></div>` : ''}
     ${sec('選考プロセス', j.selectionProcess)}
     <div class="pd-sec"><h3>この求人に応募する</h3>${cta}</div>
     ${relSec}
@@ -332,6 +342,7 @@ function build(root, jobs){
   const C = {};
   ['APPLY_PAGE', 'INQUIRY_FORM_URL', 'WAY_TEL', 'WAY_MAIL', 'CONSULT_URL', 'PROFILE_URL', 'LINE_ADD_URL', 'LINE_OA_ID', 'LINE_ICON']
     .forEach(k => { C[k] = readConst(tplMain, k); });
+  C.detailParts = readDetailParts(tplMain);
   C.CTA_NOTE = readFragment(tplMain, 'pd-ctanote');
   C.AUTHOR_BIO = readFragment(tplMain, 'bio');
 

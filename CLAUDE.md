@@ -354,3 +354,12 @@ Airtable「勤務地」には、実際の勤務地の下に「本社所在地：
 本社は働く場所とは限らないので、`work-location.js` の `workLoc()` で除いてから都道府県・市区町村・JobPosting の jobLocation を判定する。
 残りの文に「本社」「最寄」があるときは、これまでどおり原文を使う。求人ページの「勤務地」欄は原文のまま。
 ⚠ jobsite・skill・shinsotsu・zaiseika-tenshoku に同じ `work-location.js` があり、各 `template.html` にも写しがある。片方だけ直さないこと。
+
+## 求人票の細かい項目（22列・2026-12-26）
+
+ハチワレさん「福利厚生と試用期間は分けよう」「項目を細かく分ける方向に」。Airtable 求人DB（求人票）の22列（試用期間・加入保険・年間休日数・固定残業・アクセス・募集背景・開発環境など）を `fetch-jobs.js` の `DF` が取り、値があるものだけ `job.detail` に入れる。
+- 画面の組み立ては **`template.html` の `DETAIL_ROWS:start`〜`DETAIL_ROWS:end`（`detailParts()`）だけ**。`static-pages.js` はこの範囲を読み取って使う（`readDetailParts()`）。jobsite・skill・shinsotsu で同じもの（鏡写し）＋求人票システムの `detail-rows.js` に写し。片方だけ直さない。
+- 募集要項の先頭に早見（`.pd-quick`・2項目以上あるときだけ）。福利厚生・勤務地・仕事内容の中の「見出し＋同じ文」は、次が見出しか末尾のときだけ取り除いて別の行・節に出す。それ以外は元の欄に残す（文を途中で切らないため）。
+- Airtable の元の欄は変えていない。JobPosting（構造化データ）は元の値を使う。
+- ⚠ `listAll()` に渡す列は `F` と `DF` の両方。`DF` を渡し忘れると、エラーにならず細かい項目が全部消える（取得ログの「細かい項目…あり: N件」で分かる）。
+- 値を抜き出す規則の正は `C:\Users\user\jobdb-import\lib\detail_fields.js`。サイト側で値を推測しない。
