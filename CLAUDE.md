@@ -347,3 +347,10 @@ pickup-src/feature.json（載せる会社・names＝jobs.json の企業名・理
 - 求人の行には年収を出さず、区分と卒業年だけ出す（学生向けのため）。文章は公開情報だけ・数字やNo.1・応募ページへのリンク・媒体名は書かない（jobsite の pickup と同じ決まり）。出典URLは手元の `C:\Users\user\focus-lp\shinsotsu-pickup-sources.md`（Publicリポジトリに入れない）。
 - 画像は jobsite と同じAI生成の特集用ビジュアル（`assets/pickup-visuals/` に architecture・executive だけ写した）。
 - ヘッダーの「おすすめ企業特集」は template.html・job-template.html（ガイドにも効く）・apply-template.html の3か所。
+
+## 勤務地の「本社所在地：」の行（2026-12-26）
+
+Airtable「勤務地」には、実際の勤務地の下に「本社所在地：〒…」を書き添える（勤務地が分からない求人はこの行だけ）。
+本社は働く場所とは限らないので、`work-location.js` の `workLoc()` で除いてから都道府県・市区町村・JobPosting の jobLocation を判定する。
+残りの文に「本社」「最寄」があるときは、これまでどおり原文を使う。求人ページの「勤務地」欄は原文のまま。
+⚠ jobsite・skill・shinsotsu・zaiseika-tenshoku に同じ `work-location.js` があり、各 `template.html` にも写しがある。片方だけ直さないこと。

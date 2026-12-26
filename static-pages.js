@@ -100,10 +100,11 @@ function fmtPosted(d){ const m = String(d || '').match(/^(\d{4})-(\d{2})-(\d{2})
 const PREFS = ['北海道','青森県','岩手県','宮城県','秋田県','山形県','福島県','茨城県','栃木県','群馬県','埼玉県','千葉県','東京都','神奈川県',
   '新潟県','富山県','石川県','福井県','山梨県','長野県','岐阜県','静岡県','愛知県','三重県','滋賀県','京都府','大阪府','兵庫県','奈良県','和歌山県',
   '鳥取県','島根県','岡山県','広島県','山口県','徳島県','香川県','愛媛県','高知県','福岡県','佐賀県','長崎県','熊本県','大分県','宮崎県','鹿児島県','沖縄県'];
+const { workLoc } = require('./work-location');   /* 「本社所在地：」の行は勤務地の判定に使わない */
 function prefsOf(j){
   const p = (j.prefs || []).filter(x => PREFS.includes(x));
   if(p.length) return p;
-  const loc = String(j.location || '');
+  const loc = workLoc(j.location);
   return PREFS.filter(x => loc.includes(x));
 }
 /* 郵便番号つきの住所（「〒220-8509 神奈川県横浜市西区…」）が勤務地に書かれていれば postalCode・addressLocality・streetAddress も入れる（2026-11-24。jobsite の postalPlaces() の写し） */
@@ -135,11 +136,12 @@ function jobPlaces(j){
   const ad = j.addr;
   if(ad && PREF_SLUG[ad.pref]) out.push({ '@type': 'Place', address: Object.assign({ '@type': 'PostalAddress', addressCountry: 'JP', addressRegion: ad.pref },
     ad.city ? { addressLocality: ad.city } : {}, ad.street ? { streetAddress: ad.street } : {}, /^\d{3}-\d{4}$/.test(ad.zip || '') ? { postalCode: ad.zip } : {}) });
-  for(const a of postalPlaces(j.location)){
+  const work = workLoc(j.location);   /* 「本社所在地：」の行は働く場所として扱わない */
+  for(const a of postalPlaces(work)){
     if(!prefs.includes(a.pref) || out.some(p => p.address.streetAddress === a.street || (p.address.addressRegion === a.pref && p.address.addressLocality === a.city))) continue;
     out.push({ '@type': 'Place', address: { '@type': 'PostalAddress', addressCountry: 'JP', addressRegion: a.pref, addressLocality: a.city, streetAddress: a.street, postalCode: a.zip } });
   }
-  for(const m of plain(j.location).matchAll(LOC_RE)){
+  for(const m of plain(work).matchAll(LOC_RE)){
     /* 「勤務地：静岡県静岡県袋井市」のように県名が重なると市区町村側に県名が入るので、頭の県名を外して付け替える */
     let pref = m[1], city = m[2];
     for(let dup; (dup = Object.keys(PREF_SLUG).find(p => city.startsWith(p))); ){ pref = dup; city = city.slice(dup.length); }
