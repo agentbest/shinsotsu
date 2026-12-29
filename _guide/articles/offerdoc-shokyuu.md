@@ -5,7 +5,7 @@ hub: offerdoc
 pubDate: 2026-12-12
 tags: ["昇給","定期昇給","ベースアップ","求人票の見方"]
 related: ["offerdoc-kihonkyu-teate","offerdoc-shouyo","offerdoc-shoninkyu-hikaku","offerdoc-nenshu-mikata","offerdoc-rodo-joken-meiji"]
-sources: [{"t":"モデル就業規則 令和7年12月版（厚生労働省労働基準局監督課）","u":"https://www.mhlw.go.jp/content/001620507.pdf"},{"t":"令和8年賃金引上げ等の実態に関する調査の概況（厚生労働省）","u":"https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/dl/09.pdf"},{"t":"（求職者の方へ）求人票（大卒等）の見方のポイント（厚生労働省・都道府県労働局・ハローワーク）","u":"https://www.mhlw.go.jp/content/11800000/001227359.pdf"},{"t":"求人申込書（大卒等）（和歌山労働局）","u":"https://jsite.mhlw.go.jp/wakayama-roudoukyoku/content/contents/002916535.pdf"},{"t":"労働基準法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"},{"t":"労働基準法施行規則（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322M40000100023"}]
+sources: [{"t":"モデル就業規則 令和8年12月版（厚生労働省労働基準局監督課）","u":"https://www.mhlw.go.jp/content/001786195.pdf"},{"t":"令和8年賃金引上げ等の実態に関する調査の概況（厚生労働省）","u":"https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/jittai/26/dl/09.pdf"},{"t":"（求職者の方へ）求人票（大卒等）の見方のポイント（厚生労働省・都道府県労働局・ハローワーク）","u":"https://www.mhlw.go.jp/content/11800000/001227359.pdf"},{"t":"求人申込書（大卒等）（和歌山労働局）","u":"https://jsite.mhlw.go.jp/wakayama-roudoukyoku/content/contents/002916535.pdf"},{"t":"労働基準法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"},{"t":"労働基準法施行規則（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322M40000100023"}]
 ---
 求人票の「昇給年1回」は、**給与を見直して上げる機会が、1年に1回ある**という意味です。「毎年上がり続ける」「全員が同じ額だけ上がる」という約束ではありません。上がるかどうかと額は、会社の規程、業績、自分の評価などで決まります。
 
@@ -73,7 +73,7 @@ sources: [{"t":"モデル就業規則 令和7年12月版（厚生労働省労働
 
 労働基準法第89条では、常時10人以上の労働者を使用する使用者は、就業規則を作って届け出ることになっています。そこに書く事項の中に、**昇給に関する事項**が入っています。
 
-国のモデル就業規則（令和7年12月版）の第49条は、昇給の規定の例です。内容をまとめると、次のとおりです。
+国のモデル就業規則（令和8年12月版）の第46条は、昇給の規定の例です。内容をまとめると、次のとおりです。
 
 1. 昇給は、勤務成績その他が良好な労働者について、毎年決まった日に行う
 2. ただし、会社の業績の著しい低下その他やむを得ない事由がある場合は、**行わないことがある**

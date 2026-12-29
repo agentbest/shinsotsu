@@ -5,7 +5,7 @@ hub: offerdoc
 pubDate: 2026-12-12
 tags: ["休暇制度","有給休暇","夏季休暇","慶弔休暇","求人票"]
 related: ["offerdoc-kyuujitsu-ichiran","offerdoc-kyuujitsu","offerdoc-yuukyuu","offerdoc-fukuri-kousei","offerdoc-kyuujinhyou-mikata"]
-sources: [{"t":"労働基準法（e-Gov法令検索・2026年12月に確認）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"},{"t":"育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（e-Gov法令検索・2026年12月に確認）","u":"https://laws.e-gov.go.jp/law/403AC0000000076"},{"t":"モデル就業規則　令和７年12月版（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/content/001620507.pdf"}]
+sources: [{"t":"労働基準法（e-Gov法令検索・2026年12月に確認）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"},{"t":"育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（e-Gov法令検索・2026年12月に確認）","u":"https://laws.e-gov.go.jp/law/403AC0000000076"},{"t":"モデル就業規則　令和８年12月版（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/content/001786195.pdf"}]
 ---
 求人票の休暇欄は、**法律で決まった休暇**と、**会社が独自に決めた休暇**の2つに分けて読みます。年次有給休暇（有給）は前者で、労働基準法39条により、入社から6か月続けて勤め、全労働日の8割以上出勤すると、10日が与えられます。夏季、慶弔、病気などの休暇は後者で、あるかどうか、何日か、その日に賃金が出るかは会社ごとに違います。
 

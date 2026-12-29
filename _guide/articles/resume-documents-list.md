@@ -5,7 +5,7 @@ hub: resume
 pubDate: 2026-12-12
 tags: ["応募書類","提出書類","証明書","履歴書"]
 related: ["resume-what","resume-transcript","resume-graduation-expected","resume-envelope","mail-attachment-name"]
-sources: [{"t":"採用選考時に配慮すべき事項（厚生労働省 公正採用選考特設サイト）","u":"https://kouseisaiyou.mhlw.go.jp/consider.html"},{"t":"よくある質問（厚生労働省 公正採用選考特設サイト）","u":"https://kouseisaiyou.mhlw.go.jp/question.html"},{"t":"求職者の皆様へ（厚生労働省 公正採用選考特設サイト）","u":"https://kouseisaiyou.mhlw.go.jp/jobseekers.html"},{"t":"採用選考時の健康診断について（大阪労働局）","u":"https://jsite.mhlw.go.jp/osaka-roudoukyoku/hourei_seido_tetsuzuki/shokugyou_shoukai/hourei_seido/kosei/kensin.html"},{"t":"モデル就業規則 令和7年12月版（厚生労働省労働基準局監督課）","u":"https://www.mhlw.go.jp/content/001620507.pdf"},{"t":"健康診断証明書（明治大学）","u":"https://www.meiji.ac.jp/campus/medical-certificate/index.html"},{"t":"健康診断書・健康診断証明書（北海道大学 保健センター）","u":"https://www.hokudai.ac.jp/hoken/health/medical_certificate.html"},{"t":"学校推薦（福島大学 進路・就職）","u":"https://syushoku.adb.fukushima-u.ac.jp/student/recommendation.html"}]
+sources: [{"t":"採用選考時に配慮すべき事項（厚生労働省 公正採用選考特設サイト）","u":"https://kouseisaiyou.mhlw.go.jp/consider.html"},{"t":"よくある質問（厚生労働省 公正採用選考特設サイト）","u":"https://kouseisaiyou.mhlw.go.jp/question.html"},{"t":"求職者の皆様へ（厚生労働省 公正採用選考特設サイト）","u":"https://kouseisaiyou.mhlw.go.jp/jobseekers.html"},{"t":"採用選考時の健康診断について（大阪労働局）","u":"https://jsite.mhlw.go.jp/osaka-roudoukyoku/hourei_seido_tetsuzuki/shokugyou_shoukai/hourei_seido/kosei/kensin.html"},{"t":"モデル就業規則 令和8年12月版（厚生労働省労働基準局監督課）","u":"https://www.mhlw.go.jp/content/001786195.pdf"},{"t":"健康診断証明書（明治大学）","u":"https://www.meiji.ac.jp/campus/medical-certificate/index.html"},{"t":"健康診断書・健康診断証明書（北海道大学 保健センター）","u":"https://www.hokudai.ac.jp/hoken/health/medical_certificate.html"},{"t":"学校推薦（福島大学 進路・就職）","u":"https://syushoku.adb.fukushima-u.ac.jp/student/recommendation.html"}]
 ---
 就活で提出を求められる書類は、**「自分で書く物」「大学などで取る物」「手元から探す物」**の3つに分けられます。準備は、書くのに時間がかかる物からではなく、**自分の努力では早められない「取る物」の条件を調べること**から始めましょう。発行が始まる日や、受け取りまでの日数が決まっているためです。
 
@@ -95,7 +95,7 @@ sources: [{"t":"採用選考時に配慮すべき事項（厚生労働省 公正
 
 厚生労働省の同じサイトは、本籍や出生地に関することを、就職差別につながるおそれがある事項に挙げています。**「戸籍謄（抄）本」や、本籍が記載された「住民票（写し）」を提出させることも、これに当たる**と説明されています。「現住所の略図」も、生活環境を把握したり、身元調査につながったりする可能性があるとされています。
 
-では、内定のあとや入社のときはどうでしょうか。厚生労働省のモデル就業規則（令和7年12月版）は、入社した人が出す書類の例に「住民票記載事項証明書」を挙げています。解説では、年齢や現住所を確かめるために戸籍謄本（抄本）や住民票の写しを提出させることは適切ではなく、**住民票記載事項の証明書で処理するのが適切**とされています。会社は提出の目的を労働者に説明し、明らかにするようにとも書かれています。
+では、内定のあとや入社のときはどうでしょうか。厚生労働省のモデル就業規則（令和8年12月版）は、入社した人が出す書類の例に「住民票記載事項証明書」を挙げています。解説では、年齢や現住所を確かめるために戸籍謄本（抄本）や住民票の写しを提出させることは適切ではなく、**住民票記載事項の証明書で処理するのが適切**とされています。会社は提出の目的を労働者に説明し、明らかにするようにとも書かれています。
 
 | 求められた場面 | 考え方と動き方 |
 |---|---|

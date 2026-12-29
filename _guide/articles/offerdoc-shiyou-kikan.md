@@ -5,7 +5,7 @@ hub: offerdoc
 pubDate: 2026-12-12
 tags: ["試用期間","求人票","本採用","労働条件"]
 related: ["offerdoc-shiyou-kikan-joken","offerdoc-kyuujinhyou-mikata","offerdoc-rodo-joken-meiji","offerdoc-rodo-joken-tsuuchisho","offerdoc-shain-kyouiku"]
-sources: [{"t":"職業安定法施行規則（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322M40002000012"},{"t":"モデル就業規則 令和７年12月版（厚生労働省労働基準局監督課）","u":"https://www.mhlw.go.jp/content/001620507.pdf"},{"t":"労働基準法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"},{"t":"労働契約法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/419AC0000000128"},{"t":"民法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/129AC0000000089"},{"t":"[9] 試用期間中の解雇（中央労働委員会）","u":"https://www.mhlw.go.jp/churoi/assen/dl/jirei09.pdf"},{"t":"適用事業所と被保険者（日本年金機構）","u":"https://www.nenkin.go.jp/service/kounen/tekiyo/jigyosho/20150518.html"}]
+sources: [{"t":"職業安定法施行規則（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322M40002000012"},{"t":"モデル就業規則 令和８年12月版（厚生労働省労働基準局監督課）","u":"https://www.mhlw.go.jp/content/001786195.pdf"},{"t":"労働基準法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"},{"t":"労働契約法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/419AC0000000128"},{"t":"民法（e-Gov法令検索）","u":"https://laws.e-gov.go.jp/law/129AC0000000089"},{"t":"[9] 試用期間中の解雇（中央労働委員会）","u":"https://www.mhlw.go.jp/churoi/assen/dl/jirei09.pdf"},{"t":"適用事業所と被保険者（日本年金機構）","u":"https://www.nenkin.go.jp/service/kounen/tekiyo/jigyosho/20150518.html"}]
 ---
 試用期間は、**採用したあとの一定の期間、会社が仕事ぶりや勤務の様子を見て、本採用を続けるかどうかを判断する期間**です。「お試しだから、まだ社員ではない」という意味ではありません。この間も労働契約は成立していて、賃金が支払われ、条件を満たせば社会保険にも入ります。
 
@@ -46,7 +46,7 @@ sources: [{"t":"職業安定法施行規則（e-Gov法令検索）","u":"https:/
 
 ## 期間の長さに、決まった上限はある？
 
-厚生労働省のモデル就業規則（令和7年12月版）の解説には、試用期間の長さについての定めは労働基準法にはないものの、**働く人の地位を不安定にすることから、あまりに長い期間とすることは好ましくない**、と書かれています。「何か月までならよい」という数字は示されていません。
+厚生労働省のモデル就業規則（令和8年12月版）の解説には、試用期間の長さについての定めは労働基準法にはないものの、**働く人の地位を不安定にすることから、あまりに長い期間とすることは好ましくない**、と書かれています。「何か月までならよい」という数字は示されていません。
 
 モデル就業規則は、会社が就業規則を作るときの参考にする見本です。その6条でも、期間の月数は空欄で、会社が決める形になっています。見本には、「会社が特に認めたときは、試用期間を短くしたり、設けなかったりすることがある」「試用期間は勤続年数に通算する」という定めも入っています。実際にどうなっているかは、入社する会社の就業規則で確かめます。
 

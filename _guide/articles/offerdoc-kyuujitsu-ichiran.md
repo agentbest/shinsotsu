@@ -5,7 +5,7 @@ hub: offerdoc
 pubDate: 2026-12-12
 tags: ["休日欄","完全週休2日制","シフト制","4週8休","求人票"]
 related: ["offerdoc-kyuujitsu","company-holiday-check","axis-kyujitsu","offerdoc-kyuka","offerdoc-rodo-joken-chigau"]
-sources: [{"t":"令和７年就労条件総合調査の概況（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf"},{"t":"モデル就業規則　令和７年12月版（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/content/001620507.pdf"},{"t":"いわゆる「シフト制」について（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/stf/newpage_22954.html"},{"t":"「シフト制」で働くにあたって知っておきたい留意事項（労働者の方向けリーフレット）（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/content/11200000/001749112.pdf"},{"t":"労働基準法（e-Gov法令検索・2026年12月に確認）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"}]
+sources: [{"t":"令和７年就労条件総合調査の概況（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/dl/gaikyou.pdf"},{"t":"モデル就業規則　令和８年12月版（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/content/001786195.pdf"},{"t":"いわゆる「シフト制」について（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/stf/newpage_22954.html"},{"t":"「シフト制」で働くにあたって知っておきたい留意事項（労働者の方向けリーフレット）（厚生労働省・2026年12月に確認）","u":"https://www.mhlw.go.jp/content/11200000/001749112.pdf"},{"t":"労働基準法（e-Gov法令検索・2026年12月に確認）","u":"https://laws.e-gov.go.jp/law/322AC0000000049"}]
 ---
 求人票の休日欄は、**①休む曜日、②週や月の回数、③祝日の扱い、④長い休み、⑤休みをだれがいつ決めるか**、の5つに分けて読みます。「土日祝」は曜日を、「週休2日制」は回数を表す言葉なので、片方だけでは、もう片方は分かりません。
 
